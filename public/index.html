@@ -3,520 +3,197 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ayan Automations</title>
-<meta name="description" content="Websites, online booking and missed-call text-back for Houston small businesses. One-time pricing, free sample first. Based in The Woodlands, TX.">
+<title>Ayan Automations | Websites and automation for Houston service businesses</title>
+<meta name="description" content="Websites, online booking, missed-call text-back and quote follow-up for Houston service businesses. One-time pricing and a free sample first.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="claude:search" content="Website for Ayan Automations, a Texas company that sets up websites, online booking and customer follow-up for service businesses. Black pages with gold details, photos of tradespeople and gentle motion, with services, package prices, process, questions and contact details.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ayanautomations.com/">
 <meta property="og:title" content="Ayan Automations | Your business, on autopilot">
-<meta property="og:description" content="Websites, online booking and missed-call text-back for Houston small businesses. Free sample first.">
+<meta property="og:description" content="Websites, online booking, missed-call text-back and quote follow-up for Houston service businesses. One-time pricing and a free sample first.">
 <meta property="og:image" content="https://ayanautomations.com/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://ayanautomations.com/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080808'/%3E%3Cpath fill='%23f5f2ea' fill-rule='evenodd' d='M8 52 23 12h11l15 40h-10l-3-9H21l-3 9zM24 35h9l-4.5-13z'/%3E%3Ccircle cx='55' cy='48' r='4.5' fill='%23c6a664'/%3E%3C/svg%3E">
-<meta name="claude:search" content="A black, white and gold website for Ayan Automations, an AI automation business for local businesses. Visitors read the services, try a sample booking conversation and get a phone number to call or text.">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 <style>
-/* black, white, gold; editorial left-aligned layout with hairlines */
-:root{color-scheme:dark;--bg:#080808;--ink:#f5f2ea;--mute:#b9b4a8;--gold:#c6a664;--line:#353024;--d:'Playfair Display',Georgia,serif;--b:'Manrope',system-ui,sans-serif}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font:300 17px/1.65 var(--b)}
-.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-h1,h2,h3{font-family:var(--d);font-weight:400;line-height:1.08;text-wrap:balance}
-h2{font-size:clamp(36px,6vw,56px)}
-a{color:inherit;text-decoration:none}
-a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
-section{padding:96px 0;border-top:1px solid var(--line)}
-.link{display:inline-block;color:var(--gold);border-bottom:1px solid var(--gold);padding-bottom:4px}
-.solid{display:inline-block;background:var(--gold);color:#080808;padding:13px 26px;font-weight:500;border:1px solid var(--gold);transition:background .25s,color .25s}
-.solid:hover{background:transparent;color:var(--gold)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.hero{position:relative;padding:0;overflow:hidden}
+.hero .pic{position:absolute;inset:0}
+.hero .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#080808 0,rgba(8,8,8,0) 26%),linear-gradient(90deg,rgba(8,8,8,.95) 0,rgba(8,8,8,.82) 34%,rgba(8,8,8,.25) 64%,rgba(8,8,8,.05) 100%)}
+.hero .pic img{object-position:50% 45%;filter:sepia(.4) saturate(1.2) hue-rotate(-8deg) brightness(1.08)}
+#dust{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero .wrap{position:relative;min-height:min(720px,calc(100svh - 76px));display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-top:72px;padding-bottom:80px}
+.hero h1{font-size:clamp(46px,6.800vw,88px);line-height:1.03;letter-spacing:-.02em}
+.hero h1 span{display:block}.hero h1 span+span{color:var(--gold)}
+.hero .what{font-size:clamp(20px,2vw,24px);line-height:1.4;font-weight:600;max-width:560px;margin-top:26px;text-wrap:balance}
+.hero .sub{font-size:18px;color:#d0cbbf;max-width:500px;margin:12px 0 32px}
+.hero .note{font-size:16px;color:var(--mute);margin-top:24px}
+@media(max-width:1020px){.hero .pic::after{background:linear-gradient(0deg,#080808 0,rgba(8,8,8,0) 26%),linear-gradient(90deg,rgba(8,8,8,.94) 0,rgba(8,8,8,.8) 48%,rgba(8,8,8,.25) 90%)}.hero .sub{max-width:430px}.hero .what{max-width:430px}}
+@media(max-width:760px){.hero{display:flex;flex-direction:column-reverse}.hero .pic{position:relative;height:clamp(260px,46vw,350px);transform:none!important}.hero .pic::after{background:linear-gradient(180deg,#080808 0,rgba(8,8,8,0) 34%,rgba(8,8,8,0) 72%,#080808 100%)}.hero .wrap{min-height:0;padding-top:48px;padding-bottom:28px;width:100%}.hero .what,.hero .sub{max-width:none}}
+@media(max-width:460px){.hero .btns,.hero .btn{width:100%}}
+.halo,.words,#phone,.beats,.hero .end{display:none}.hero .btn .sm{display:none}.hero .btn .lg{display:inline}
+/* 3D stage: only when motion.js switches it on */
+.is3d .hero{display:block;overflow:visible;height:360vh}
+.is3d .pin{position:sticky;top:76px;height:calc(100vh - 76px);height:calc(100svh - 76px);overflow:hidden}
+.is3d .hero .pic{position:absolute;inset:0;height:auto}
+.is3d .hero .wrap{position:absolute;inset:0;min-height:0;padding-top:0;padding-bottom:0;margin:auto;z-index:3;pointer-events:none}.is3d .hero .wrap a{pointer-events:auto}
+.is3d .halo{display:block;position:absolute;inset:0;background:radial-gradient(closest-side at 50% 50%,rgba(198,166,100,.16),rgba(198,166,100,.04) 55%,transparent);transform:scale(1.1,1);opacity:0}
+.is3d #phone{display:block;position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+.is3d .words{display:block;position:absolute;inset:0;z-index:1;font-family:var(--h);font-weight:500;letter-spacing:-.03em;font-size:min(calc(10.5vw - 4.700vh - 5px),22vh);line-height:1}
+.words p{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:40vh;visibility:hidden}.words span{flex:1 1 0;white-space:nowrap}.words span:first-child{text-align:right}.words .g{color:var(--gold)}
+.is3d .beats{display:block;position:absolute;left:0;right:0;bottom:4.500vh;z-index:3;text-align:center}.beats li{position:absolute;left:24px;right:24px;bottom:0;font-size:18px;font-weight:500;visibility:hidden}.beats b{color:var(--gold);font-weight:700;margin-right:8px}
+.is3d .hero .end{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;visibility:hidden}.end h2{max-width:560px;font-size:clamp(38px,5vw,66px)}.end .lead{max-width:460px}.end .btn{margin-top:30px}
+.is3d .miss-sec{display:none}
+@media(max-width:640px){.is3d .pin{top:66px;height:calc(100vh - 66px);height:calc(100svh - 66px)}}
+@media(max-width:760px),(max-aspect-ratio:1/1){
+.is3d .hero{height:330vh}
+.is3d .hero .pic::after{background:linear-gradient(180deg,#080808 0,rgba(8,8,8,.92) 48%,rgba(8,8,8,.25) 78%,#080808 100%)}.is3d .hero .pic img{object-position:50% 100%}
+.is3d .hero .wrap{justify-content:flex-start;padding-top:clamp(22px,5vh,48px)}.is3d .hero .note{display:none}.is3d .hero h1{font-size:clamp(42px,12.500vw,60px)}.is3d .hero .what{margin-top:16px;font-size:19px}.is3d .hero .sub{font-size:17px;line-height:1.55;margin:8px 0 20px}
+.is3d .hero .btns{flex-wrap:nowrap;gap:10px}.is3d .hero .btns .btn{padding:0 18px;flex:1 1 auto;width:auto}.is3d .hero .btn .lg{display:none}.is3d .hero .btn .sm{display:inline}
+.is3d .words{font-size:min(18vw,11vh)}.words p{flex-direction:column;justify-content:space-between;align-items:stretch;gap:0;padding:4vh 0 11vh}.words span{flex:none;text-align:center!important}
+.is3d .beats{bottom:3vh}.beats li{font-size:16px;line-height:1.4}.beats b{display:block;margin:0}
+.end h2{font-size:clamp(34px,9.500vw,48px)}.is3d .hero .end .lead{font-size:17px}.end .btn{margin-top:20px}}
 </style>
 </head>
-<body>
-<style>
-nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding-top:24px;padding-bottom:24px;font-size:15px}
-.brand{font-family:var(--d);font-size:24px;color:var(--gold)}
-nav div{display:flex;gap:24px;flex-wrap:wrap}nav div a:hover{color:var(--gold)}
-.hero{padding-top:88px;padding-bottom:112px}
-.hero h1{font-size:clamp(52px,11vw,128px);line-height:.98;}
-.hero h1 em{color:var(--gold);display:block}
-.hero p{max-width:440px;margin:32px 0 36px;color:var(--mute);font-size:19px}
-.hero .act{display:flex;gap:32px;flex-wrap:wrap;align-items:center}
-@keyframes rise{from{transform:translateY(18px);opacity:.2}to{transform:none;opacity:1}}
-</style>
-<style>
-.topbar{position:sticky;top:0;z-index:15;background:#080808;border-bottom:1px solid transparent;transition:border-color .3s}
-.topbar.scrolled{border-bottom-color:var(--line)}
-.topbar nav{flex-wrap:nowrap;padding-top:14px;padding-bottom:14px}
-.topbar nav .links{display:flex;gap:24px}
-.nav-act{display:flex;gap:10px;align-items:center}
-.solid.sm{padding:9px 16px;font-size:14px}
-.menu{display:none;background:none;border:1px solid var(--line);border-radius:8px;width:40px;height:38px;cursor:pointer;position:relative}
-.menu i{position:absolute;left:11px;right:11px;height:1.5px;background:var(--ink);transition:transform .25s,opacity .2s}
-.menu i:nth-child(1){top:13px}.menu i:nth-child(2){top:18px}.menu i:nth-child(3){top:23px}
-.menu[aria-expanded=true] i:nth-child(1){transform:translateY(5px) rotate(45deg)}.menu[aria-expanded=true] i:nth-child(2){opacity:0}.menu[aria-expanded=true] i:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
-.topbar .brand{white-space:nowrap}.nav-act{flex:none}
-section[id]{scroll-margin-top:76px}
-@media(max-width:900px){
- .topbar nav .links{display:none;position:absolute;left:0;right:0;top:100%;background:#080808;border-bottom:1px solid var(--line);flex-direction:column;gap:0;padding:4px 24px 14px}
- .topbar nav .links.open{display:flex}
- .topbar nav .links a{padding:13px 0;border-top:1px solid var(--line);font-size:17px}
- .menu{display:inline-block}
- .topbar nav .brand{font-size:19px}
- .topbar nav{gap:10px}
- .solid.sm{padding:8px 12px;font-size:13px}
-}
-</style>
-<div class="topbar"><nav class="wrap" aria-label="Main">
-  <a class="brand" href="#top">Ayan Automations</a>
-  <div class="links" id="links"><a href="#demo">Demo</a><a href="#packages">Packages</a><a href="#services">Services</a><a href="#why">Why us</a><a href="#about">About</a><a href="#contact">Contact</a></div>
-  <div class="nav-act"><a class="solid sm" href="#contact">Free sample</a><button class="menu" type="button" aria-expanded="false" aria-controls="links" aria-label="Menu"><i></i><i></i><i></i></button></div>
-</nav></div>
-<script>
-(()=>{const bar=document.querySelector('.topbar'),btn=bar.querySelector('.menu'),links=document.getElementById('links');
-const set=o=>{links.classList.toggle('open',o);btn.setAttribute('aria-expanded',o);btn.setAttribute('aria-label',o?'Close menu':'Menu')};
-btn.addEventListener('click',()=>set(!links.classList.contains('open')));
-links.addEventListener('click',e=>{if(e.target.closest('a'))set(false)});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});
-const on=()=>bar.classList.toggle('scrolled',scrollY>10);addEventListener('scroll',on,{passive:true});on();})();
-</script>
-<header class="wrap hero" id="top">
-  <div>
-   <h1>Your business, <em>on autopilot.</em></h1>
-   <p class="sub">You do the work. I set up the stuff that answers, books and follows up while you're busy. Based in The Woodlands, TX.</p>
-   <div class="act"><a class="solid" href="#contact">Get a free sample for my business</a><a class="ghost" href="#demo">Try the demo</a></div>
-  </div>
-  <figure class="dash flow">
-   <figcaption><span>When you miss a call</span><span>Example</span></figcaption>
-   <ul>
-    <li><b>2:14 PM</b><div><span>Missed call</span><small>You’re on a job. The phone rings out.</small></div></li>
-    <li><b>2:14 PM</b><div><span>A text goes out for you</span><small>“Sorry we missed you, this is Northline Detail. Want to book by text?”</small></div></li>
-    <li><b>2:16 PM</b><div><span>They reply</span><small>“Yes. Does Saturday morning work?”</small></div></li>
-    <li><b>2:17 PM</b><div><span>Booked</span><small>Saturday 10 AM, on your calendar.</small></div></li>
-   </ul>
-  </figure>
-</header>
+<body id="top">
+<header class="top"><div class="wrap">
+ <a class="logo" href="#top" aria-label="Ayan Automations, home">Ayan Automations</a>
+ <nav class="links" id="links" aria-label="Main"><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#process">Process</a><a href="#faq">FAQ</a></nav>
+ <div class="right"><a class="tel" href="tel:+19362903494">(936) 290-3494</a><a class="btn" href="#contact"><span class="lg">Get a free sample</span><span class="sm">Free sample</span></a>
+ <button class="menu" type="button" aria-expanded="false" aria-controls="links" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2"/></svg></button></div>
+</div></header>
+<main>
+<section class="hero" id="stage"><div class="pin"><div class="pic"><img src="https://images.unsplash.com/photo-1510623425998-4894a2ad0da9?auto=format&amp;fit=crop&amp;q=75&amp;w=1800" srcset="https://images.unsplash.com/photo-1510623425998-4894a2ad0da9?auto=format&amp;fit=crop&amp;q=75&amp;w=900 900w, https://images.unsplash.com/photo-1510623425998-4894a2ad0da9?auto=format&amp;fit=crop&amp;q=75&amp;w=1400 1400w, https://images.unsplash.com/photo-1510623425998-4894a2ad0da9?auto=format&amp;fit=crop&amp;q=75&amp;w=2000 2000w" sizes="100vw" width="1800" height="1200" fetchpriority="high" alt="Houston skyline at night with highway light trails" onerror="this.parentNode.remove()"></div>
+<div class="halo"></div>
+<div class="words" aria-hidden="true"><p><span>Missed</span><span>call.</span></p><p><span>Text</span><span>back.</span></p><p class="g"><span>Job</span><span>booked.</span></p></div>
+<canvas id="phone" aria-hidden="true"></canvas>
+<div class="wrap"><h1><span>Your business,</span><span>on autopilot.</span></h1>
+<p class="what">Websites and automation for Houston service businesses</p>
+<p class="sub">We handle missed calls, online booking and quote follow-up while you work.</p>
+<div class="btns"><a class="btn" href="#contact">Get a free sample</a><a class="btn line" href="tel:+19362903494"><span class="lg">Call (936) 290-3494</span><span class="sm">Call us</span></a></div>
+<p class="note">One-time setup from $99. Serving The Woodlands and Greater Houston.</p></div>
+<ol class="beats"><li><b>2:14 PM</b> You are on a job and the phone rings out.</li><li><b>2:14 PM</b> A text goes out and they reply.</li><li><b>2:17 PM</b> Saturday at 10 AM, on your calendar.</li></ol>
+<div class="wrap end"><h2>Miss the call, keep the customer</h2><p class="lead">The caller gets a text back right away, books a time, and you see it all when you are free.</p><a class="btn" href="demo.html">Try the demo</a></div>
+</div></section>
 
 <style>
-.marq{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:24px 0;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.marq-t{display:flex;align-items:center;width:max-content;animation:marq 48s linear infinite}
-.marq span{font-family:var(--b);font-weight:500;text-transform:uppercase;letter-spacing:.2em;font-size:clamp(13px,1.4vw,16px);color:var(--ink);white-space:nowrap}
-.marq i{width:5px;height:5px;border-radius:50%;background:var(--gold);margin:0 36px;flex:none}
-.marq:hover .marq-t{animation-play-state:paused}
+.marq{overflow:hidden;padding:22px 0;background:var(--bg);color:var(--mute);border-top:1px solid var(--line);border-bottom:1px solid var(--line);position:relative;z-index:4}
+.marq div{display:flex;align-items:center;width:max-content;animation:marq 80s linear infinite}.marq:hover div{animation-play-state:paused}
+.marq span{font-weight:500;font-size:17px;white-space:nowrap}.marq i{width:5px;height:5px;border-radius:50%;background:var(--gold);margin:0 34px;flex:none}
 @keyframes marq{to{transform:translateX(-50%)}}
-@media (prefers-reduced-motion:reduce){.marq-t{animation:none}}
-.ln{padding-bottom:.08em}
-#how .prog{height:1px;background:var(--gold);transform-origin:0 50%;transform:scaleX(0);margin-top:28px}
-#how .steps li{transition:color .3s}
 </style>
-<div class="marq" aria-label="Services"><div class="marq-t"><span>Websites</span><i></i><span>Online booking</span><i></i><span>Missed-call text-back</span><i></i><span>Quote follow-up</span><i></i><span>Win-back messages</span><i></i><span>Chatbots</span><i></i><span>Google profile cleanup</span><i></i><span>AI phone receptionist</span><i></i><span aria-hidden="true">Websites</span><i></i><span aria-hidden="true">Online booking</span><i></i><span aria-hidden="true">Missed-call text-back</span><i></i><span aria-hidden="true">Quote follow-up</span><i></i><span aria-hidden="true">Win-back messages</span><i></i><span aria-hidden="true">Chatbots</span><i></i><span aria-hidden="true">Google profile cleanup</span><i></i><span aria-hidden="true">AI phone receptionist</span><i></i></div></div>
+<div class="marq" aria-label="Services"><div><span>Websites</span><i></i><span>Online booking</span><i></i><span>Missed-call text-back</span><i></i><span>Quote follow-up</span><i></i><span>Customer win-back</span><i></i><span>Website chatbots</span><i></i><span>Google profile cleanup</span><i></i><span>AI phone receptionist</span><i></i><span aria-hidden="true">Websites</span><i></i><span aria-hidden="true">Online booking</span><i></i><span aria-hidden="true">Missed-call text-back</span><i></i><span aria-hidden="true">Quote follow-up</span><i></i><span aria-hidden="true">Customer win-back</span><i></i><span aria-hidden="true">Website chatbots</span><i></i><span aria-hidden="true">Google profile cleanup</span><i></i><span aria-hidden="true">AI phone receptionist</span><i></i></div></div>
 
 <style>
-.pack{display:grid;grid-template-columns:1fr 1.6fr;gap:40px;border-top:1px solid var(--line);padding:48px 0}
-.pack:first-of-type{margin-top:48px}
-.pack h3{font-size:36px}.pack>div>p{color:var(--mute);margin-top:8px;max-width:260px}
-.pack ul{list-style:none}
-.pack>ul>li{display:grid;grid-template-columns:1fr 1.3fr;gap:20px;padding:14px 0;border-bottom:1px solid var(--line)}
-.pack>ul>li:first-child{padding-top:0}.pack>ul>li:last-child{border:0}
-.pack b{font-weight:400}.pack span{color:var(--mute);font-size:15px}
-.pack li>div{color:var(--mute);font-size:15px}
-.more{border:0;padding:0;margin-top:8px}.more:first-of-type{margin-top:8px}.more summary{font:400 14px var(--b);color:var(--gold)}.inc{margin-top:6px}.pack .inc li{display:block;border:0;padding:2px 0 2px 16px;position:relative;font-size:14px}
-.inc li::before{content:"";position:absolute;left:0;top:.8em;width:8px;height:1px;background:var(--gold)}
-.pack>div>p{font-size:22px;line-height:1.55;max-width:340px!important}.pack li>div{font-size:17px!important}.pack .inc li{font-size:16px}.pack b{font-size:19px}.more summary{font-size:16px!important}
-.pack .fit{color:var(--gold);font-size:15px}.pack>div>p{margin-top:14px}
-@media(max-width:720px){.pack{grid-template-columns:1fr;gap:24px}.pack>ul>li{grid-template-columns:1fr;gap:2px}}
+.trades{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:44px}
+.trades li{position:relative;aspect-ratio:19/14;border-radius:10px;overflow:hidden;background:#1a1814}
+.trades li::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,8,8,.88) 0,rgba(8,8,8,.1) 48%)}
+.trades img{transition:transform .8s cubic-bezier(.2,.7,.2,1);filter:saturate(.8) brightness(.9) contrast(1.05)}.trades li:hover img{transform:scale(1.06)}
+.trades h3{position:absolute;z-index:1;left:22px;bottom:18px;right:16px;font-size:21px}
+@media(max-width:760px){.trades{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.trades h3{font-size:16px;left:14px;bottom:12px;right:10px}}
 </style>
-<section id="demo">
- <div class="wrap demo">
-  <h2>Go ahead, try it</h2>
-  <p>Pick your type of business and a situation, reply as the customer, and watch what the business owner sees. This is a scripted sample with a made-up business and prices. Nothing is sent or booked.</p>
-  <div class="tabs trades" role="group" aria-label="Type of business"><button type="button" data-t="detail">Detailer</button><button type="button" data-t="clean">Cleaner</button><button type="button" data-t="lawn">Lawn care</button><button type="button" data-t="barber">Barber</button></div>
-  <div class="tabs" role="group" aria-label="Demo situation"><button type="button" data-s="call">Missed call</button><button type="button" data-s="quote">Quiet quote</button><button type="button" data-s="back">Win-back</button></div>
-  <div class="stage">
-   <div class="phone"><header><strong id="biz">Northline Detail Co.</strong><span>Customer's phone</span></header><div id="log" aria-live="polite"></div><div id="opts"></div></div>
-   <div class="panel"><header><strong>Owner's view</strong><span>Sample</span></header><dl id="card"></dl><div id="owner" aria-live="polite"></div><h3>Activity</h3><ul id="acts"></ul></div>
-  </div>
- </div>
-</section>
-<style>
-.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:48px;align-items:stretch}
-.plan{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:18px;background:#11100d;padding:28px}
-.plan.best{border-color:var(--gold);background:#14120d}
-.badge{align-self:flex-start;background:var(--gold);color:#080808;font-size:12px;font-weight:600;border-radius:4px;padding:3px 10px;margin-bottom:12px}
-.plan h3{font-size:34px}.tag{color:var(--mute);font-size:16px;margin-top:6px}
-.price{font:400 52px/1.1 var(--d);color:var(--gold);margin-top:20px}.price small{font:400 14px var(--b);color:var(--mute)}
-.save{font-size:14px;color:var(--mute)}
-.plan ul{list-style:none;margin:20px 0 26px;flex:1}.plan li{padding:9px 0;border-top:1px solid #29251d;font-size:15px}
-.plan a{text-align:center}
-.terms{color:var(--mute);margin-top:28px;max-width:720px}
-.single{list-style:none;margin-top:16px}.single li{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid #29251d}
-@media(max-width:860px){.plans{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section id="packages">
- <div class="wrap">
-  <h2>Packages</h2>
-  <p class="offer">Pay once. Pick the bundle that fixes your biggest headache, or buy just one thing.</p>
-  <div class="plans">
-   <article class="plan "><h3>Autopilot</h3><p class="tag">For owners who want the whole thing handled, from being found to coming back.</p>
-    <p class="price"><small>from</small> $1,399</p><p class="save">$1,693 bought separately. You save $294.</p>
-    <ul><li>Everything in Front Desk</li><li><b>Quote follow-up:</b> reminds people who went quiet</li><li><b>Win-back:</b> invites past customers to return</li><li><b>Chatbot:</b> answers common questions</li></ul><a class="ghost" href="#contact">Ask about Autopilot</a></article>
-   <article class="plan best"><span class="badge">Recommended</span><h3>Front Desk</h3><p class="tag">For busy owners who miss calls while working.</p>
-    <p class="price"><small>from</small> $749</p><p class="save">$896 bought separately. You save $147.</p>
-    <ul><li>Everything in Spotlight</li><li><b>Missed-call text-back:</b> replies when you can't pick up</li><li><b>Online booking:</b> customers pick an open time</li></ul><a class="solid" href="#contact">Ask about Front Desk</a></article>
-   <article class="plan "><h3>Spotlight</h3><p class="tag">For businesses that need to look good when people search.</p>
-    <p class="price"><small>from</small> $399</p><p class="save">$448 bought separately. You save $49.</p>
-    <ul><li><b>Website:</b> your services, photos and contact buttons</li><li><b>Google profile cleanup:</b> correct hours, services and info</li></ul><a class="ghost" href="#contact">Ask about Spotlight</a></article>
-  </div>
-  <p class="terms">Every setup includes 14 days of free fixes after launch. Changes after that are quoted separately. Some tools, like texting and phone services, charge their own fees, which you pay directly to the provider. You get your final price in writing before any work starts.</p>
-  <details><summary>Single service prices</summary><ul class="single"><li><span>Google profile cleanup</span><span>from $99</span></li><li><span>Lead request form</span><span>from $149</span></li><li><span>Online booking</span><span>from $199</span></li><li><span>Win-back messages</span><span>from $199</span></li><li><span>Missed-call text-back</span><span>from $249</span></li><li><span>Quote follow-up</span><span>from $249</span></li><li><span>Website</span><span>from $349</span></li><li><span>Chatbot</span><span>from $349</span></li><li><span>Lead-to-booking system</span><span>from $599</span></li><li><span>AI phone receptionist</span><span>from $599</span></li></ul></details>
- </div>
-</section>
-<section id="services">
- <div class="wrap">
-  <h2>Services</h2>
-  <div class="pack"><div><h3>Get found</h3><p>People look you up before they call. If they find old hours or nothing at all, they move on.</p></div><ul>
-    <li><b>Websites</b><p class="sp"><small>from</small> $349 <small>one-time</small></p><div>A fast, phone-friendly site with your services, photos of your work, common questions and one clear way to contact you.<details class="more"><summary>What you get</summary><ul class="inc"><li>Home, services, gallery and contact sections</li><li>Layout that works on phones</li><li>Tap-to-call and quote buttons</li></ul></details></div></li>
-    <li><b>Google profile cleanup</b><p class="sp"><small>from</small> $99 <small>one-time</small></p><div>I check your hours, services, photos and contact info, then set up an easy way to ask customers for reviews.<details class="more"><summary>What you get</summary><ul class="inc"><li>Review of hours, services, photos and description</li><li>Review request link and message</li><li>A short list of what to keep updated</li></ul></details></div></li>
-    <li><b>Lead generation</b><p class="sp"><small>from</small> $149 <small>one-time</small></p><div>A short request form that collects the job, location and timing, so you know what someone needs before you call.<details class="more"><summary>What you get</summary><ul class="inc"><li>Request form for job, location and timing</li><li>Alert to you for each new request</li><li>One list to track who you've answered</li></ul></details></div></li>
-  </ul></div>
-  <div class="pack"><div><h3>Get booked</h3><p>You can't answer the phone with a buffer in your hand. This handles the first reply and gets them a time.</p></div><ul>
-    <li><b>Missed-call text-back</b><p class="sp"><small>from</small> $249 <small>one-time</small></p><div>A missed caller can choose to get a text, then say what they need while you finish the job in front of you.<details class="more"><summary>What you get</summary><ul class="inc"><li>Opt-in before any text</li><li>Your greeting and questions</li><li>Summary of the conversation for you</li></ul></details></div></li>
-    <li><b>AI phone receptionist</b><p class="sp"><small>from</small> $599 <small>one-time</small></p><div>Picks up when you can't, says it's an AI, takes details, books open times and passes anything unusual to you.<details class="more"><summary>What you get</summary><ul class="inc"><li>Call script and rules you approve</li><li>Booking into open times</li><li>Handoff to you when it's unsure</li></ul></details></div></li>
-    <li><b>Chatbots</b><p class="sp"><small>from</small> $349 <small>one-time</small></p><div>Answers questions about services, hours and booking using information you approve. Hard questions go to you.<details class="more"><summary>What you get</summary><ul class="inc"><li>Answers from your services, hours and policies</li><li>Collects name and contact details</li><li>Passes hard questions to you</li></ul></details></div></li>
-    <li><b>Online booking</b><p class="sp"><small>from</small> $199 <small>one-time</small></p><div>Customers choose a service and an open time. Reminders help cut down on forgotten appointments.<details class="more"><summary>What you get</summary><ul class="inc"><li>Services, lengths and open hours</li><li>Confirmation and reminders</li><li>Easy rescheduling</li></ul></details></div></li>
-    <li><b>Lead-to-booking system</b><p class="sp"><small>from</small> $599 <small>one-time</small></p><div>Asks a new lead the right questions, offers a time, confirms it and follows up if they stop replying.<details class="more"><summary>What you get</summary><ul class="inc"><li>Qualifying questions for your trade</li><li>Time offers and confirmation</li><li>Follow-up if they go quiet</li></ul></details></div></li>
-  </ul></div>
-  <div class="pack"><div><h3>Customer follow-up</h3><p>Somebody asked for a price last week and never wrote back. Somebody else loved your work and forgot your name. Go get them.</p></div><ul>
-    <li><b>Quote follow-up</b><p class="sp"><small>from</small> $249 <small>one-time</small></p><div>When a quote goes quiet, a short series of reminders goes out in words you approved, and stops when they answer.<details class="more"><summary>What you get</summary><ul class="inc"><li>Reminder timing you choose</li><li>Stops on a reply or opt-out</li><li>Price questions sent to you</li></ul></details></div></li>
-    <li><b>Smart win-back</b><p class="sp"><small>from</small> $199 <small>one-time</small></p><div>Finds customers who agreed to hear from you and are due again, such as three months after their last visit.<details class="more"><summary>What you get</summary><ul class="inc"><li>Rules for when a customer is due</li><li>Only people who agreed to messages</li><li>Your approval before anything sends</li></ul></details></div></li>
-  </ul></div>
- </div>
-</section>
+<section><div class="wrap"><h2>Built for businesses that work by appointment and by quote</h2>
+<p class="lead">Each setup uses your own services, prices and wording, whatever trade you are in.</p>
+<ul class="trades"><li><img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&amp;fit=crop&amp;w=760&amp;h=560&amp;q=70" width="760" height="560" loading="lazy" alt="Detailer hand washing a black car outside a brick building" onerror="this.remove()"><h3>Auto detailing</h3></li><li><img src="https://images.unsplash.com/photo-1603712725038-e9334ae8f39f?auto=format&amp;fit=crop&amp;w=760&amp;h=560&amp;q=70" width="760" height="560" loading="lazy" alt="Silhouette of a cleaner mopping a lobby at sunset" onerror="this.remove()"><h3>Cleaning</h3></li><li><img src="https://images.unsplash.com/photo-1605117882932-f9e32b03fea9?auto=format&amp;fit=crop&amp;w=760&amp;h=560&amp;q=70" width="760" height="560" loading="lazy" alt="Worker trimming the edge of a front lawn" onerror="this.remove()"><h3>Lawn care</h3></li><li><img src="https://images.unsplash.com/photo-1567894340315-735d7c361db0?auto=format&amp;fit=crop&amp;w=760&amp;h=560&amp;q=70&amp;crop=focalpoint&amp;fp-y=.34" width="760" height="560" loading="lazy" alt="Barber cutting a customer’s hair" onerror="this.remove()"><h3>Barbershops</h3></li><li><img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&amp;fit=crop&amp;w=760&amp;h=560&amp;q=70" width="760" height="560" loading="lazy" alt="Greasy hands tightening an engine part with a wrench" onerror="this.remove()"><h3>Auto repair</h3></li><li><img src="https://images.unsplash.com/photo-1625148230889-8195e85aae6b?auto=format&amp;fit=crop&amp;w=760&amp;h=560&amp;q=70" width="760" height="560" loading="lazy" alt="Handyman wearing a full tool belt beside a ladder" onerror="this.remove()"><h3>Handyman and plumbing</h3></li></ul></div></section>
 
 <style>
-.demo>p{color:var(--mute);max-width:620px;margin-top:20px}
-.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:32px 0 20px}
-.tabs.trades{margin-bottom:0}.tabs.trades+.tabs{margin-top:14px;border-top:1px solid var(--line);padding-top:14px}
-.tabs button,#opts button,#owner button{font:400 15px var(--b);background:transparent;color:var(--gold);border:1px solid var(--gold);padding:9px 16px;cursor:pointer}
-.tabs button[aria-pressed="true"],.tabs button:hover,#opts button:hover,#owner button{background:var(--gold);color:#080808}
-.stage{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px}
-.phone,.panel{border:1px solid var(--line);padding:22px}.phone{border-color:var(--gold)}
-.stage header{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:12px;font-size:14px}
-.stage header span{color:var(--gold)}
-#log{display:flex;flex-direction:column;gap:12px;padding:20px 0;height:400px;overflow-y:auto}
-.m{max-width:85%;padding:10px 14px;font-size:15px;line-height:1.5;border:1px solid var(--line);align-self:flex-start;flex:none;animation:rise .35s ease both}
-.m.me{align-self:flex-end;background:var(--ink);color:#111;border-color:var(--ink)}
-.m.sys{align-self:center;border:0;color:var(--gold);text-align:center}
-#opts{display:flex;gap:10px;flex-wrap:wrap;min-height:44px}
-dl div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
-dt{color:var(--mute)}dd{text-align:right}
-#owner:not(:empty){border:1px solid var(--gold);padding:14px;margin-top:16px;font-size:15px}
-#owner p{margin-bottom:10px}
-.panel h3{font-size:24px;margin:20px 0 8px}
-#acts{list-style:none;font-size:14px;color:var(--mute)}#acts li{padding:4px 0}
-@media(max-width:800px){.stage{grid-template-columns:minmax(0,1fr)}}
+.miss{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.050fr);gap:48px 80px;align-items:center}.miss .btn{margin-top:30px}
+.flow{border:1px solid #3d362a;border-radius:14px;background:var(--panel);padding:26px 30px 14px}
+.flow header{display:flex;justify-content:space-between;gap:12px;color:var(--mute);font-size:15px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.flow li{display:grid;grid-template-columns:78px minmax(0,1fr);gap:18px;padding:18px 0;border-top:1px solid var(--line)}.flow li:first-child{border:0}
+.flow b{color:var(--gold);font-weight:600;font-size:15px;padding-top:2px;font-variant-numeric:tabular-nums;white-space:nowrap}.flow h3{font-size:18px}.flow p{color:var(--mute);font-size:16px;line-height:1.5;margin-top:3px}.flow li:last-child h3{color:var(--gold)}
+@media(max-width:860px){.miss{grid-template-columns:minmax(0,1fr)}}@media(max-width:460px){.flow{padding:20px 18px 8px}.flow li{grid-template-columns:66px minmax(0,1fr);gap:12px}.flow b{font-size:14px}}
 </style>
-
+<section class="panelbg miss-sec"><div class="wrap miss"><div><h2>Miss the call, keep the customer</h2>
+<p class="lead">When you can’t pick up, the caller gets a text back right away. They can ask a question or book a time, and you see it all when you are free.</p>
+<a class="btn line" href="demo.html">Try the demo</a></div>
+<figure class="flow"><header><span>When you miss a call</span><span>Example</span></header><ul><li><b>2:14 PM</b><div><h3>Missed call</h3><p>You are on a job and the phone rings out.</p></div></li><li><b>2:14 PM</b><div><h3>A text goes out for you</h3><p>“Sorry we missed you, this is Northline Detail. Want to book by text?”</p></div></li><li><b>2:16 PM</b><div><h3>The customer replies</h3><p>“Yes. Does Saturday morning work?”</p></div></li><li><b>2:17 PM</b><div><h3>Booked</h3><p>Saturday at 10 AM, on your calendar.</p></div></li></ul></figure></div></section>
 
 <style>
-.split{display:grid;grid-template-columns:1fr 1.4fr;gap:56px}
-.split p{margin-bottom:18px;color:var(--mute);max-width:560px}
-.steps{list-style:none;counter-reset:s;margin-top:28px}
-.steps li{counter-increment:s;display:flex;gap:24px;padding:16px 0;border-top:1px solid var(--line)}
-.steps li::before{content:"0" counter(s);color:var(--gold)}
-@media(max-width:720px){.split{grid-template-columns:1fr;gap:28px}}
+#services .lead{margin-bottom:52px}
+.grp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:28px 72px;padding:46px 0;border-top:1px solid #4a4436}.grp:last-child{padding-bottom:0}
+.grp>div h3{font-family:var(--h);font-weight:500;font-size:30px;line-height:1.2}.grp>div p{color:var(--mute);margin-top:12px;max-width:340px}
+.grp li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 28px;padding:20px 0;border-top:1px solid var(--line)}.grp li:first-child{border:0;padding-top:4px}.grp li:last-child{padding-bottom:0}
+.grp h4{font-size:19px;line-height:1.35;transition:color .2s}.grp li:hover h4{color:var(--goldh)}.grp li p{grid-column:1;color:var(--mute);max-width:560px}
+.grp li span{grid-column:2;grid-row:1;font-weight:700;color:var(--gold);font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(max-width:860px){.grp{grid-template-columns:minmax(0,1fr);padding:38px 0}.grp>div p{max-width:560px}.grp li p{grid-column:1/-1}}
 </style>
-<section id="about">
- <div class="wrap split">
-  <h2>What to expect</h2>
-  <div><p>You deal with one person from the first call to launch. You see a free example and the price in writing before you decide, and you get 14 days of free fixes after it goes live.</p>
-  <ol class="steps"><li>We talk about what's costing you time or customers.</li><li>I build an example for your business.</li><li>You test it before any customer sees it.</li></ol></div>
- </div>
-</section>
-
+<section id="services"><div class="wrap"><h2>Services</h2><p class="lead">Buy one service or combine several. All prices are one-time setup fees.</p>
+<div class="grp" id="web"><div><h3>Website and Google</h3><p>Customers look you up before they call. We make sure they find current information and an easy way to reach you.</p></div><ul><li><h4>Business website</h4><p>A fast site that works on phones, with your services, photos, common questions, and call and quote buttons.</p><span>From $349</span></li><li><h4>Quote request form</h4><p>Collects the job, location and timing, then alerts you to each new request.</p><span>From $149</span></li><li><h4>Google profile cleanup</h4><p>Corrects your hours, services, photos and contact details, and adds a review request link.</p><span>From $99</span></li></ul></div><div class="grp" id="calls"><div><h3>Calls and booking</h3><p>Keep new inquiries moving while you are on a job or closed for the day.</p></div><ul><li><h4>Missed-call text-back</h4><p>Offers missed callers help by text, asks your questions and sends you a summary.</p><span>From $249</span></li><li><h4>Online booking</h4><p>Customers choose a service and an open time, then get a confirmation and reminders.</p><span>From $199</span></li><li><h4>Website chatbot</h4><p>Answers questions about your services, hours and policies, and passes harder ones to you.</p><span>From $349</span></li><li><h4>AI phone receptionist</h4><p>Answers when you can’t, says it is an AI, takes details and books open times.</p><span>From $599</span></li><li><h4>Lead-to-booking system</h4><p>Asks new leads your qualifying questions, offers times, confirms, and follows up if they stop replying.</p><span>From $599</span></li></ul></div><div class="grp" id="follow"><div><h3>Customer follow-up</h3><p>Stay in touch with people who already asked for a price or hired you once.</p></div><ul><li><h4>Quote follow-up</h4><p>Sends reminders in wording you approve and stops as soon as the customer replies.</p><span>From $249</span></li><li><h4>Customer win-back</h4><p>Reminds past customers when they are due for another visit. You approve each message.</p><span>From $199</span></li></ul></div></div></section>
 
 <style>
-#how ol{max-width:760px}#how h3{font-size:30px;margin-bottom:6px}#how li p{color:var(--mute)}
-details{border-top:1px solid var(--line);padding:20px 0;max-width:760px}
-details:first-of-type{margin-top:40px}
-summary{cursor:pointer;font-family:var(--d);font-size:26px}
-summary::marker{color:var(--gold)}
-details p{color:var(--mute);margin-top:10px}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:46px}
+.plans>li{display:flex;flex-direction:column;padding:32px;border:1px solid #37312680;border-color:#373126;border-radius:12px;background:var(--panel)}.plans .rec{border-color:var(--gold);background:#17140e}
+.nm{display:flex;justify-content:space-between;align-items:center;gap:12px}.nm h3{font-family:var(--h);font-weight:500;font-size:29px}.nm em{font-style:normal;font-size:14px;font-weight:600;color:var(--gold)}
+.plans p{color:var(--mute);margin-top:8px;min-height:56px}
+.plans strong{font-size:46px;font-weight:700;line-height:1.1;letter-spacing:-.03em;margin-top:20px}.plans small{font-size:16px;font-weight:500;letter-spacing:0;color:var(--mute)}
+.plans .sv{font-size:15px;margin-top:8px;min-height:0}
+.plans ul{margin:24px 0 32px;padding-top:20px;border-top:1px solid var(--line);flex:1}
+.plans ul li,.terms li{display:flex;gap:11px;align-items:flex-start;padding:6px 0}.plans ul svg,.terms svg{width:20px;height:20px;flex:none;margin-top:4px;color:var(--gold)}
+.terms{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px 28px;margin-top:34px;font-weight:500;line-height:1.45}
+.fine{color:var(--mute);font-size:16px;margin-top:20px;max-width:760px}
+@media(max-width:940px){.plans{grid-template-columns:minmax(0,1fr)}.plans>li{padding:28px 24px}.plans p{min-height:0}.terms{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.terms{grid-template-columns:minmax(0,1fr)}}
 </style>
-<style>
-.why{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 56px;margin-top:48px}
-.why h3{font-size:30px;color:var(--gold);margin-bottom:8px}.why p{color:var(--mute);font-size:19px}
-@media(max-width:720px){.why{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section id="why">
- <div class="wrap">
-  <h2>Why us</h2>
-  <div class="why">
-   <div class="wide"><h3>Not your typical agency</h3><p>We have a lot more to offer than one service. Websites, missed calls, booking, chatbots, quote follow-ups and win-backs: one place takes you from getting found to getting customers back.</p></div>
-   <div><h3>We're local</h3><p>We're based in The Woodlands, so you're working with neighbors.</p></div>
-   <div><h3>No runaround</h3><p>You talk to the person setting it up. No call center and no ticket line.</p></div>
-   <div><h3>You see it first</h3><p>You try an example and get the price in writing before you decide.</p></div>
-   <div><h3>You stay in charge</h3><p>Your wording, your prices, your rules. Nothing goes live until you say so.</p></div>
-  </div>
- </div>
-</section>
-
-<section id="how">
- <div class="wrap">
-  <h2>How it works</h2>
-  <ol class="steps">
-   <li><div><h3>Talk</h3><p>You tell me how customers reach you now and where things slip.</p></div></li>
-   <li><div><h3>Example</h3><p>I show you a sample made for your business, with the price in writing.</p></div></li>
-   <li><div><h3>Build and test</h3><p>We try it with pretend customers and fix what feels wrong.</p></div></li>
-   <li><div><h3>Launch</h3><p>It goes live once you approve it. We agree up front on how changes and fixes work.</p></div></li>
-  </ol>
- </div>
-</section>
-
-<section id="questions">
- <div class="wrap">
-  <h2>Common questions</h2>
-  <details><summary>What does it cost?</summary><p>See the packages above for starting prices. You pay once for setup, and you get a written price before any work starts, including any tool fees you would pay the provider.</p></details>
-  <details><summary>Do I need to be good with tech?</summary><p>No. You tell me how your business works, and I'll walk you through the parts you use.</p></details>
-  <details><summary>Can I start with just one thing?</summary><p>Yes. Starting with your biggest headache is the best way to see if it helps.</p></details>
-  <details><summary>Will customers know it's AI?</summary><p>Yes. Phone and chat assistants say they're automated, and you can take over a conversation.</p></details>
-  <details><summary>Who controls the messages?</summary><p>You approve the wording, prices and rules. Texts go only to people who agreed to get them.</p></details>
- </div>
-</section>
+<section class="panelbg" id="pricing"><div class="wrap"><h2>Packages and pricing</h2><p class="lead">Three packages that cost less than buying each service on its own.</p>
+<ul class="plans"><li><div class="nm"><h3>Spotlight</h3></div><p>Website and Google profile for businesses that need to be found.</p><strong><small>From</small> $399</strong><p class="sv">One-time setup. Saves $49.</p><ul><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.500 8.200 14.700 16 6" fill="none" stroke="currentColor" stroke-width="2.400"/></svg>Business website</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.500 8.200 14.700 16 6" fill="none" stroke="currentColor" stroke-width="2.400"/></svg>Google profile cleanup</li></ul><a class="btn line" href="#contact">Get started</a></li><li class="rec"><div class="nm"><h3>Front Desk</h3><em>Recommended</em></div><p>For owners who miss calls while they work.</p><strong><small>From</small> $749</strong><p class="sv">One-time setup. Saves $147.</p><ul><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.500 8.200 14.700 16 6" fill="none" stroke="currentColor" stroke-width="2.400"/></svg>Everything in Spotlight</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.500 8.200 14.700 16 6" fill="none" stroke="currentColor" stroke-width="2.400"/></svg>Missed-call text-back</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.500 8.200 14.700 16 6" fill="none" stroke="currentColor" stroke-width="2.400"/></svg>Online booking</li></ul><a class="btn" href="#contact">Get started</a></li><li><div class="nm"><h3>Autopilot</h3></div><p>The full setup, from first search to repeat customer.</p><strong><small>From</small> $1,399</strong><p class="sv">One-time setup. Saves $294.</p><ul><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.500 8.200 14.700 16 6" fill="none" stroke="currentColor" stroke-width="2.400"/></svg>Everything in Front Desk</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.500 8.200 14.700 16 6" fill="none" stroke="currentColor" stroke-width="2.400"/></svg>Quote follow-up</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.500 8.200 14.700 16 6" fill="none" stroke="currentColor" stroke-width="2.400"/></svg>Customer win-back</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.500 8.200 14.700 16 6" fill="none" stroke="currentColor" stroke-width="2.400"/></svg>Website chatbot</li></ul><a class="btn line" href="#contact">Get started</a></li></ul>
+<ul class="terms"><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.500 8.200 14.700 16 6" fill="none" stroke="currentColor" stroke-width="2.400"/></svg>Final price in writing before work starts</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.500 8.200 14.700 16 6" fill="none" stroke="currentColor" stroke-width="2.400"/></svg>No monthly fee from us</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.500 8.200 14.700 16 6" fill="none" stroke="currentColor" stroke-width="2.400"/></svg>You approve all wording, prices and rules</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.500 8.200 14.700 16 6" fill="none" stroke="currentColor" stroke-width="2.400"/></svg>14 days of free fixes after launch</li></ul>
+<p class="fine">Some tools, such as texting and phone services, charge their own usage fees. You pay those directly to the provider, and we list them in your quote.</p></div></section>
 
 <style>
-#contact h2{max-width:700px}
-.num{display:block;font-family:var(--b);font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:.02em;font-size:clamp(36px,7vw,68px);line-height:1;color:var(--gold);margin:28px 0}
-.cta{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
-.cta button{font:300 17px var(--b);background:none;border:0;border-bottom:1px solid var(--gold);color:var(--gold);cursor:pointer}
-footer{border-top:1px solid var(--line);padding-top:28px;padding-bottom:40px;color:var(--mute);font-size:14px}
+.prog{height:2px;background:var(--gold);transform-origin:0 50%;margin-top:52px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;counter-reset:s;padding-top:28px}
+.steps li{counter-increment:s}.steps h3{font-size:22px}.steps h3::before{content:counter(s) ". "}.steps p{color:var(--mute);margin-top:8px}
+@media(max-width:899px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.steps{grid-template-columns:minmax(0,1fr);gap:24px}}
 </style>
-<section id="contact">
- <div class="wrap">
-  <h2>Get a free sample for your business.</h2><p class="offer">Text me your business name and your biggest headache. I'll make a short example of how I'd fix it. Free, and no obligation to buy.</p>
-  <span class="num">936-290-3494</span><p class="msg" id="msg">Hi Ayan, I run [business name]. My biggest headache is [missed calls, booking, follow-up]. Can I get the free sample?</p>
-  <div class="cta"><a class="solid" href="sms:+19362903494">Text me</a><a class="ghost" href="tel:+19362903494">Call me</a><a class="ghost" href="mailto:ayanautomations597@gmail.com?subject=Free%20sample&body=Hi%20Ayan%2C%20I%20run%20%5Bbusiness%20name%5D.%20My%20biggest%20headache%20is%20%5Bmissed%20calls%2C%20booking%2C%20follow-up%5D.%20Can%20I%20get%20the%20free%20sample%3F">Email me</a><button type="button" id="copymsg">Copy message</button><button type="button" id="copy">Copy number</button></div>
-  <p class="offer" style="font-size:16px">Email: ayanautomations597@gmail.com</p>
- </div>
-</section>
-<footer class="wrap">Ayan Automations · The Woodlands, Texas</footer>
+<section id="process"><div class="wrap"><h2>How a project works</h2><div class="prog"></div>
+<ol class="steps"><li><h3>Consultation</h3><p>You tell us how customers reach you today and where jobs get lost.</p></li><li><h3>Free sample</h3><p>We build a short example for your business and send it with a written price.</p></li><li><h3>Build and test</h3><p>We set everything up and test it with you before any customer sees it.</p></li><li><h3>Launch</h3><p>It goes live when you approve it. Fixes are free for the first 14 days.</p></li></ol></div></section>
 
 <style>
-body{font-weight:400;background:radial-gradient(900px 600px at 80% 0,#2a2112 0,transparent 70%) no-repeat,var(--bg)}
-h1,h2,h3{letter-spacing:-.01em}
-nav .brand{color:var(--ink);font-size:28px}
-.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:center;padding-top:56px;padding-bottom:88px}
-.hero h1{font-size:clamp(52px,8vw,96px)}.hero h1 em{display:block}
-.hero .kicker{color:var(--gold);font-size:14px;margin:0 0 14px}.hero .sub{margin:24px 0 30px}
-.hero .act{gap:12px}
-.solid,.ghost,.tabs button,#opts button,#owner button{border-radius:8px}
-.solid{background:var(--ink);border-color:var(--ink)}.solid:hover{color:var(--ink)}
-.ghost{display:inline-block;padding:13px 26px;border:1px solid #4a4436;background:#141310}.ghost:hover{border-color:var(--gold)}
-.dash{border:1px solid #3d362a;border-radius:18px;background:#11100d;padding:20px}
-.dash figcaption,.dash li{display:flex;justify-content:space-between;gap:12px;font-size:14px}
-.dash figcaption{color:var(--mute)}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:16px 0}
-.stats div{background:#1a1813;border-radius:12px;padding:12px;font-size:13px;color:var(--mute)}
-.stats b{display:block;font:400 40px/1 var(--d);color:var(--gold)}
-.dash ul{list-style:none}.dash li{padding:11px 0;border-top:1px solid #29251d}.dash em{font-style:normal;color:var(--gold);text-align:right}
-.flow figcaption{padding-bottom:14px}
-.dash.flow li{display:grid;grid-template-columns:76px 1fr;gap:14px;align-items:start;padding:16px 0}
-.flow b{font-weight:500;color:var(--gold);font-size:13px;font-variant-numeric:tabular-nums;padding-top:2px}
-.flow li span{display:block;color:var(--ink);font-size:15px}
-.flow li small{display:block;color:var(--mute);font-size:13.5px;line-height:1.5;margin-top:4px}
-.flow li:last-child span{color:var(--gold)}
-
-.phone,.panel{border-radius:18px;background:#11100d}.m{border-radius:14px}
-#services .pack{display:block;border:1px solid #332e23;border-radius:18px;background:#0f0e0c;padding:28px;margin:0}
-#services .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
-#services h2{grid-column:1/-1;margin-bottom:24px}
-#services .pack>div>p{font-size:18px!important;max-width:none!important;margin-bottom:24px}
-#services .pack>ul>li{display:block;padding:16px 0;border:0;border-top:1px solid #29251d}
-#services .pack b{font-weight:600;font-size:17px!important;display:block;margin-bottom:4px}
-#services .pack li>div{font-size:15px!important}#services .pack .inc li{font-size:14px}
-@media(max-width:900px){.hero,#services .wrap{grid-template-columns:minmax(0,1fr)}}
+.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px 72px}
+details{border-bottom:1px solid var(--line)}details:first-child{border-top:1px solid var(--line)}
+summary{display:flex;justify-content:space-between;gap:20px;align-items:center;padding:20px 0;font-weight:600;font-size:19px;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}summary:hover{color:var(--goldh)}
+summary svg{width:20px;height:20px;flex:none;color:var(--gold);transition:transform .2s}details[open] summary svg{transform:rotate(180deg)}
+details p{color:var(--mute);padding:0 40px 22px 0;max-width:660px}
+@media(max-width:860px){.faq{grid-template-columns:minmax(0,1fr)}}
 </style>
+<section class="panelbg" id="faq"><div class="wrap faq"><h2>Frequently asked questions</h2><div><details><summary>Are there any monthly costs?<svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 7.500 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2"/></svg></summary><p>We charge once for setup and have no monthly fee. Some tools, such as texting and phone services, charge their own usage fees, which you pay directly to the provider. We list those in your written quote.</p></details><details><summary>Can I start with one service?<svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 7.500 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2"/></svg></summary><p>Yes. Every service is available on its own, and you can add others later.</p></details><details><summary>Do I need to be technical?<svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 7.500 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2"/></svg></summary><p>No. We handle the setup and show you the parts you will use.</p></details><details><summary>Will customers know they are talking to an AI?<svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 7.500 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2"/></svg></summary><p>Yes. Phone and chat assistants identify themselves as automated, and you can take over a conversation at any time.</p></details><details><summary>Who controls what gets sent?<svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 7.500 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2"/></svg></summary><p>You do. You approve the wording, prices and rules, and messages only go to people who agreed to receive them.</p></details><details><summary>What happens after the first 14 days?<svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 7.500 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2"/></svg></summary><p>Fixes are free for 14 days after launch. Changes after that are quoted separately, so you know the cost before agreeing.</p></details></div></div></section>
 
 <style>
-#services .wrap{display:block}
-#services h2{margin-bottom:32px}
-#services .pack{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:72px;background:none;border:0;border-top:1px solid #332e23;border-radius:0;padding:80px 0}
-#services .pack h3{font-size:52px}
-#services .pack>ul>li{padding:36px 0}
-#services .pack>ul>li:first-child{border-top:0;padding-top:0}
-#services .pack>ul>li:last-child{padding-bottom:0}
-#services .pack b{font-size:21px!important;margin-bottom:10px}
-#services .pack li>div{font-size:17px!important;line-height:1.75}
-#services .more{margin-top:16px}
-@media(max-width:800px){#services .pack{grid-template-columns:minmax(0,1fr);gap:36px;padding:56px 0}}
+.cta{background:radial-gradient(800px 500px at 85% 100%,#2a2112 0,transparent 70%)}.cta .wrap{display:grid;grid-template-columns:minmax(0,1.300fr) minmax(0,1fr);gap:40px 72px;align-items:center}.cta .btns{margin-top:30px}
+.cta dl{border:1px solid #3d362a;border-radius:14px;padding:10px 28px;background:var(--panel)}.cta dl div{padding:18px 0;border-top:1px solid var(--line)}.cta dl div:first-child{border:0}
+.cta dt{color:var(--mute);font-size:15px}.cta dd{font-size:18px;font-weight:600;overflow-wrap:anywhere}.cta dd a{text-decoration:none}.cta dd a:hover{color:var(--goldh)}
+.cta dd.big{font-size:clamp(26px,3vw,34px);font-weight:700;color:var(--gold);line-height:1.25;font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(max-width:860px){.cta .wrap{grid-template-columns:minmax(0,1fr)}}@media(max-width:460px){.cta .btns,.cta .btn{width:100%}.cta dl{padding:6px 20px}}
 </style>
-<style>
-/* wider display face needs smaller sizes */
-h1,h2,h3{letter-spacing:0;line-height:1.15}
-.hero h1{font-size:clamp(40px,5.6vw,68px)}
-h2{font-size:clamp(32px,4.6vw,46px)}
-#services .pack h3{font-size:40px}
-</style>
-<style>
-.offer{font-size:20px;color:var(--mute);max-width:560px;margin-top:20px}
-.msg{max-width:520px;margin-bottom:24px;color:var(--mute)}
-</style>
+<section class="cta" id="contact"><div class="wrap"><div><h2>Get a free sample for your business</h2>
+<p class="lead">Send us your business name and what you need. We’ll build a short example and give you a written price. There is no obligation to buy.</p>
+<div class="btns"><a class="btn" href="sms:+19362903494">Text us</a><a class="btn line" href="tel:+19362903494">Call</a><a class="btn line" href="mailto:ayanautomations597@gmail.com?subject=Free%20sample%20request&amp;body=Business%20name%3A%0AWhat%20you%20need%3A%0ABest%20number%20to%20reach%20you%3A">Email</a></div></div>
+<dl><div><dt>Phone and text</dt><dd class="big"><a href="tel:+19362903494">(936) 290-3494</a></dd></div><div><dt>Email</dt><dd><a href="mailto:ayanautomations597@gmail.com?subject=Free%20sample%20request&amp;body=Business%20name%3A%0AWhat%20you%20need%3A%0ABest%20number%20to%20reach%20you%3A">ayanautomations597@gmail.com</a></dd></div><div><dt>Service area</dt><dd>The Woodlands and Greater Houston</dd></div></dl>
+</div></section>
+</main>
+<footer><div class="wrap cols">
+ <div><a class="logo" href="#top">Ayan Automations</a><p>Websites, booking and customer follow-up for service businesses in The Woodlands and Greater Houston.</p></div>
+ <div><h3>Services</h3><ul><li><a href="#web">Website and Google</a></li><li><a href="#calls">Calls and booking</a></li><li><a href="#follow">Customer follow-up</a></li></ul></div>
+ <div><h3>Company</h3><ul><li><a href="#pricing">Pricing</a></li><li><a href="#process">Process</a></li><li><a href="#faq">FAQ</a></li><li><a href="demo.html">Product demo</a></li></ul></div>
+ <div><h3>Contact</h3><ul><li><a href="tel:+19362903494">(936) 290-3494</a></li><li><a href="mailto:ayanautomations597@gmail.com?subject=Free%20sample%20request&amp;body=Business%20name%3A%0AWhat%20you%20need%3A%0ABest%20number%20to%20reach%20you%3A">ayanautomations597@gmail.com</a></li><li>The Woodlands, Texas</li></ul></div>
+</div><div class="wrap end">© 2026 Ayan Automations. Stock photography from Unsplash.</div></footer>
 <script>
-const $=id=>document.getElementById(id),log=$('log'),opts=$('opts'),owner=$('owner'),acts=$('acts');
-let data={};
-const trades={
- detail:{name:'Northline Detail Co.',ask:'What do you drive?',key:'Vehicle',sizes:[['Sedan',0],['SUV',30],['Truck',50]],need:'What does it need?',jobs:[['Full detail',180],['Interior only',100],['Ceramic coating',450]],extra:['Any pet hair to remove?',30],see:'when we see the car',quote:['full detail for your SUV','Full detail',210,'detail quote'],ago:'3 months',back:'Time for another detail?'},
- clean:{name:'Brightside Cleaning Co.',ask:'How big is your home?',key:'Home',sizes:[['1-2 bedrooms',0],['3 bedrooms',40],['4+ bedrooms',80]],need:'What kind of clean?',jobs:[['Standard clean',140],['Deep clean',220],['Move-out clean',280]],extra:['Any pets at home?',20],see:'when we see the home',quote:['deep clean for your 3-bedroom home','Deep clean',260,'cleaning quote'],ago:'6 weeks',back:'Time for another cleaning?'},
- lawn:{name:'Greenway Lawn Care',ask:'How big is your yard?',key:'Yard',sizes:[['Small',0],['Medium',15],['Large',35]],need:'What does it need?',jobs:[['Mowing',45],['Yard cleanup',120],['Fresh mulch',180]],extra:['Is the grass overgrown?',30],see:'when we see the yard',quote:['cleanup for your large yard','Yard cleanup',155,'yard quote'],ago:'1 month',back:'Time for another mow?'},
- barber:{name:'Westside Barbershop',ask:'Who do you want to see?',key:'Barber',sizes:[['Marcus',0],['Dee',0],['No preference',0]],need:'What are you getting?',jobs:[['Haircut',30],['Cut and beard',45],['Beard trim',18]],extra:['Add a hot towel?',8],see:'when you are in the chair',quote:['haircuts for your wedding party of 5','Group haircuts',150,'group quote'],ago:'5 weeks',back:'Time for a fresh cut?'}
-};
-let trade='detail';
-const T=()=>trades[trade];
-function el(tag,text,cls){const e=document.createElement(tag);e.textContent=text;if(cls)e.className=cls;return e}
-function say(t,cls){log.appendChild(el('div',t,'m '+(cls||'')));log.scrollTop=log.scrollHeight}
-function did(t){acts.appendChild(el('li',t))}
-function card(changes){Object.assign(data,changes);$('card').replaceChildren(...Object.entries(data).map(([k,v])=>{const r=el('div','');r.append(el('dt',k),el('dd',v));return r}))}
-function btn(label,fn){const b=el('button',label);b.type='button';b.onclick=fn;return b}
-function ask(list){opts.replaceChildren(...list.map(([l,fn,quiet])=>btn(l,()=>{if(!quiet)say(l,'me');opts.replaceChildren();fn(l)})))}
-function ownerAsk(text,label,fn){opts.replaceChildren();owner.replaceChildren(el('p',text),btn(label,()=>{owner.replaceChildren();fn()}))}
-function end(){ask([['Start over',()=>run(current),true]])}
-function stop(){say("You're unsubscribed. No more messages.");card({Status:'Opted out'});did('Removed from all messages');end()}
-function handoff(why){say("I'll have the owner reply to you personally.");card({Status:'Needs you'});did('Passed to owner: '+why);end()}
-function times(){say('Which time works?');ask([['Tuesday 10 AM',book],['Friday 2 PM',book],['Neither works',()=>handoff('wants another time')]])}
-function book(t){say("You're booked for "+t+".");card({Status:'Booked',Time:t});did('Added to calendar');ask([['Skip to the day before',()=>remind(t),true]])}
-function remind(t){say('Reminder: see you '+t+'. Can you make it?');did('Reminder sent');ask([['Confirm',()=>{say('Perfect, see you then.');card({Status:'Confirmed'});did('Customer confirmed');ask([['Skip to after the visit',review,true]])}],['Reschedule',()=>{did('Old time released');times()}]])}
-function review(){say("Thanks for choosing us. Would you leave us an honest review?");card({Status:'Completed'});did('Review request sent');end()}
-function missed(){const t=T();say('Missed call','sys');say("Sorry we missed you, this is "+t.name+"'s automated assistant. Want help by text?");card({Status:'New lead',Source:'Missed call'});did('Call missed, text offered');
- ask([['Yes, please',()=>{say(t.ask);ask(t.sizes.map(([v,x])=>[v,()=>service(v,x)]))}],['No thanks',stop]])}
-function service(v,extra){const t=T();card({[t.key]:v});say(t.need);ask(t.jobs.map(([j,base])=>[j,()=>{card({Service:j});say(t.extra[0]);ask([['Yes',()=>price(base+extra+t.extra[1])],['No',()=>price(base+extra)]])}]))}
-function price(n){card({Estimate:'$'+n+' (sample)'});did('Estimate built from owner price list');say('Your estimate is $'+n+'. The final price is confirmed '+T().see+'.');times()}
-function quote(){const t=T(),[what,job,n,label]=t.quote;say(t.name+' quote: '+what+', $'+n+'.','sys');card({Status:'Quote sent',Service:job,Estimate:'$'+n+' (sample)'});did('Quote sent');
- const msg='Hi, any questions about your $'+n+' '+label+'? Reply STOP to opt out.';
- ask([['Skip 2 days with no reply',()=>ownerAsk('Draft: "'+msg+'"','Approve and send',()=>{say(msg);card({Status:'Followed up'});did('Owner approved follow-up');ask([["Let's book it",times],["That's too high",()=>handoff('price concern')],['STOP',stop]])}),true]])}
-function back(){const t=T(),msg=t.back+' We have openings this week. Reply STOP to opt out.';say(t.ago+' since the last visit','sys');card({Status:'Due again','Last visit':t.ago+' ago','Text permission':'Yes'});did('Opted-in customer is due');
- ownerAsk('Draft: "'+msg+'"','Approve and send',()=>{say(msg);did('Owner approved message');ask([['Yes, book me',times],['Not right now',()=>{say('No problem. See you next time.');card({Status:'Not now'});end()}],['STOP',stop]])})}
-const flows={call:missed,quote:quote,back:back};let current='call';
-function run(k){current=k;data={};log.replaceChildren();opts.replaceChildren();owner.replaceChildren();acts.replaceChildren();document.querySelectorAll('[data-s]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===k));flows[k]()}
-document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>run(b.dataset.s));
-function pick(k){trade=k;$('biz').textContent=T().name;document.querySelectorAll('[data-t]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===k));run(current)}
-document.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>pick(b.dataset.t));
-pick('detail');
-$('copymsg').onclick=async e=>{const b=e.target;try{await navigator.clipboard.writeText($('msg').textContent);b.textContent='Copied'}catch{b.textContent='Select the message above to copy'}};
-$('copy').onclick=async e=>{const b=e.target;try{await navigator.clipboard.writeText('936-290-3494');b.textContent='Copied'}catch{b.textContent='Select the number above to copy'}};
+{const b=document.querySelector('.menu'),l=document.getElementById('links');
+const set=o=>{l.classList.toggle('open',o);b.setAttribute('aria-expanded',o)};
+b.addEventListener('click',()=>set(!l.classList.contains('open')));
+l.addEventListener('click',()=>set(false));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&l.classList.contains('open')){set(false);b.focus()}});}
 </script>
-<style>
-/* motion layer */
-html.lenis,html.lenis body{height:auto}html.lenis{scroll-behavior:auto}
-#bar{position:fixed;left:0;top:0;height:2px;width:100%;background:var(--gold);transform-origin:0 50%;transform:scaleX(0);z-index:20}
-.hero{position:relative;isolation:isolate}
-#dust{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
-.w{display:inline-block;will-change:transform,filter}
-.glow{position:relative}
-.glow::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(280px circle at var(--x,50%) var(--y,50%),rgba(198,166,100,.14),transparent 70%)}
-.glow:hover::after{opacity:1}
-.why>div{border:1px solid var(--line);border-radius:18px;padding:26px}
-</style>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" integrity="sha384-HOvlOYPIs/zjoIkWUGXkVmXsjr8GuZLV+Q+rcPwmJOVZVpvTSXQChiN4t9Euv9Vc" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" integrity="sha384-P8VzCVnT9NBUkMrpcIZrJbA7EBjJvh/fJS6PmP+4nLIM284DtsImIv8D0fFjIkeh" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js" integrity="sha384-xb96EMJeax+NLXMC88ZBa1xAeAW+kn+horHh/zFlbMLG2UPWhMJJSlv7fi57hS+Q" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.32/dist/lenis.min.js" integrity="sha384-RQrdVij4tV17GVCNldm7ZbzebBRU7iihAQXwoA4F85FcNnzI8ONL7CQz4U/GWj1D" crossorigin="anonymous"></script>
-<script>
-// Motion only adds on top: if a library fails to load or motion is turned off, the page stays fully visible.
-(()=>{
-if(!window.gsap||!window.ScrollTrigger||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-gsap.registerPlugin(ScrollTrigger);if(window.SplitText)gsap.registerPlugin(SplitText);
-const q=s=>gsap.utils.toArray(s);
-if(window.Lenis){const lenis=new Lenis({anchors:true});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);log.setAttribute('data-lenis-prevent','')}
-const bar=document.body.appendChild(Object.assign(document.createElement('div'),{id:'bar'}));
-gsap.to(bar,{scaleX:1,ease:'none',scrollTrigger:{start:0,end:'max',scrub:.3}});
-
-// headline: words come into focus one by one
-const h1=document.querySelector('.hero h1');
-const split=node=>[...node.childNodes].forEach(n=>{if(n.nodeType===3){const f=document.createDocumentFragment();n.textContent.split(/(\s+)/).forEach(t=>{if(!t)return;if(/^\s+$/.test(t))f.append(t);else{const x=document.createElement('span');x.className='w';x.textContent=t;f.append(x)}});n.replaceWith(f)}else split(n)});
-split(h1);
-gsap.timeline({defaults:{ease:'power3.out'}})
- .from('nav',{y:-20,opacity:0,duration:.6})
- .from('.hero h1 .w',{y:40,opacity:0,filter:'blur(12px)',duration:.9,stagger:.12,clearProps:'filter'},'-=.3')
- .from('.hero .kicker,.hero .sub,.hero .act',{y:20,opacity:0,duration:.7,stagger:.12},'-=.6')
- .from('.dash',{y:50,opacity:0,duration:.9},'-=.8')
- .from('.dash li',{x:30,opacity:0,duration:.5,stagger:.18},'-=.3');
-
-// sections rise as you reach them
-q((window.SplitText?'':'h2,')+'.plan,.demo>p,.tabs,.stage,#services .pack>div,#services .pack>ul>li,.why>div,#about .split>div>p,#questions details,#contact .offer,.num,.msg,.cta').forEach(e=>
- gsap.from(e,{y:44,opacity:0,duration:.8,ease:'power3.out',clearProps:'transform,opacity',scrollTrigger:{trigger:e,start:'top 90%',once:true}}));
-document.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>ScrollTrigger.refresh()));
-
-// section titles: each line slides up out of a mask
-if(window.SplitText){q('h2').forEach(t=>SplitText.create(t,{type:'lines',mask:'lines',linesClass:'ln',autoSplit:true,onSplit:s=>gsap.from(s.lines,{yPercent:110,duration:1.05,ease:'power4.out',stagger:.12,scrollTrigger:{trigger:t,start:'top 90%',once:true}})}))}
-
-// how it works: on big screens the section holds still while each step lights up in turn
-const how=document.querySelector('#how'),steps=q('#how .steps li');
-if(how&&steps.length){const prog=how.querySelector('.steps').insertAdjacentElement('beforebegin',Object.assign(document.createElement('div'),{className:'prog'}));
- const mm=gsap.matchMedia();
- mm.add('(min-width:900px)',()=>{gsap.set(steps,{opacity:.25});
-  const tl=gsap.timeline({scrollTrigger:{trigger:how,start:'top 8%',end:'+='+steps.length*300,pin:true,scrub:.6}});
-  tl.to(prog,{scaleX:1,ease:'none',duration:steps.length},0);
-  steps.forEach((li,i)=>{tl.to(li,{opacity:1,duration:.5},i);tl.to(li.querySelector('h3'),{color:'#c6a664',duration:.5},i);if(i<steps.length-1)tl.to(li,{opacity:.5,duration:.5},i+.9)});});
- mm.add('(max-width:899px)',()=>{gsap.set(prog,{scaleX:1});steps.forEach(li=>gsap.from(li,{y:44,opacity:0,duration:.8,ease:'power3.out',scrollTrigger:{trigger:li,start:'top 90%',once:true}}))});}
-
-if(matchMedia('(pointer:fine)').matches){
- q('.dash,.phone,.panel,.why>div,.plan,#services .pack>ul>li').forEach(c=>{c.classList.add('glow');c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--x',e.clientX-r.left+'px');c.style.setProperty('--y',e.clientY-r.top+'px')})});
- q('.solid,.ghost').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();gsap.to(b,{x:(e.clientX-r.left-r.width/2)*.25,y:(e.clientY-r.top-r.height/2)*.35,duration:.3})});b.addEventListener('pointerleave',()=>gsap.to(b,{x:0,y:0,duration:.6,ease:'elastic.out(1,.4)'}))});
-}
-
-// slow gold dust behind the headline
-const hero=document.querySelector('.hero'),c=hero.appendChild(Object.assign(document.createElement('canvas'),{id:'dust'})),g=c.getContext('2d');
-c.setAttribute('aria-hidden','true');
-let W,H,on=true;const size=()=>{W=c.width=hero.clientWidth;H=c.height=hero.clientHeight};size();addEventListener('resize',size);
-const dots=Array.from({length:55},()=>({x:Math.random(),y:Math.random(),r:Math.random()*1.6+.4,s:Math.random()*.00035+.00012,p:Math.random()*6}));
-new IntersectionObserver(e=>on=e[0].isIntersecting).observe(hero);
-gsap.ticker.add(t=>{if(!on)return;g.clearRect(0,0,W,H);dots.forEach(d=>{d.y-=d.s;if(d.y<0)d.y=1;g.globalAlpha=.2+.35*Math.abs(Math.sin(t+d.p));g.fillStyle='#c6a664';g.beginPath();g.arc(d.x*W+Math.sin(t*.4+d.p)*8,d.y*H,d.r,0,7);g.fill()})});
-})();
-</script>
-<style>
-/* services as tidy card columns */
-#services .pack{display:block;padding:56px 0}
-#services .pack>div>p{max-width:620px!important;margin:10px 0 28px}
-#services .pack>ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch}
-#services .pack>ul>li,#services .pack>ul>li:first-child,#services .pack>ul>li:last-child{border:1px solid #332e23;border-radius:18px;background:#11100d;padding:24px}
-#services .pack li>div{font-size:16px!important;line-height:1.65}
-#services .pack b{font-size:19px!important}
-@media(max-width:900px){#services .pack>ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){#services .pack>ul{grid-template-columns:minmax(0,1fr)}}
-</style>
-<style>
-@media(min-width:901px){
-#services .pack>ul{grid-template-columns:repeat(6,minmax(0,1fr))}
-#services .pack>ul>li{grid-column:span 2}
-#services .pack>ul>li:nth-child(4):nth-last-child(2),#services .pack>ul>li:nth-child(4):nth-last-child(2)+li,#services .pack>ul>li:first-child:nth-last-child(2),#services .pack>ul>li:first-child:nth-last-child(2)+li{grid-column:span 3}
-}
-</style>
-<style>
-/* price + 3D tilt on service cards */
-.sp{font:400 30px/1.1 var(--d);color:var(--gold);margin:2px 0 12px}.sp small{font:400 13px var(--b);color:var(--mute)}
-#services .pack>ul>li{box-shadow:0 1px 0 #4a4028,0 6px 0 #1d190f,0 14px 24px rgba(0,0,0,.6);transform-style:preserve-3d}
-#services .pack>ul{row-gap:22px}
-#services .pack>ul>li.tilting{border-color:var(--gold);box-shadow:0 1px 0 #8a7443,0 8px 0 #2b2414,0 30px 45px rgba(0,0,0,.7)}
-.tilting>b,.tilting>.sp{transform:translateZ(34px)}.tilting>div{transform:translateZ(16px)}
-</style>
-<script>
-// tilt follows the mouse; skipped on touch screens and when motion is turned off
-if(matchMedia('(hover:hover) and (pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion: reduce)').matches)
-document.querySelectorAll('#services .pack>ul>li').forEach(c=>{
- c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.classList.add('tilting');c.style.transform=`perspective(700px) rotateX(${-y*14}deg) rotateY(${x*14}deg) translateY(-6px)`;c.style.setProperty('--x',e.clientX-r.left+'px');c.style.setProperty('--y',e.clientY-r.top+'px')});
- c.addEventListener('pointerleave',()=>{c.classList.remove('tilting');c.style.transform=''});
- c.style.transition='transform .15s ease-out,box-shadow .2s,border-color .2s';
-});
-</script>
-<style>
-/* brighter gold hover glow */
-.glow::after{background:radial-gradient(320px circle at var(--x,50%) var(--y,50%),rgba(255,214,120,.12),transparent 70%)}
-.glow:hover{border-color:#4a4436}
-#services .pack>ul>li.tilting{border-color:#f0cd78;box-shadow:0 1px 0 #b8964f,0 8px 0 #3a3018,0 0 34px rgba(240,205,120,.28),0 30px 45px rgba(0,0,0,.7)}
-</style>
-<style>.why>.wide{grid-column:1/-1}</style>
+<script src="phone.js"></script>
+<script src="motion.js"></script>
 </body>
 </html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Product demo | Ayan Automations</title>
+<meta name="description" content="A scripted walkthrough of missed-call text-back, quote follow-up and customer win-back.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080808'/%3E%3Cpath fill='%23f5f2ea' fill-rule='evenodd' d='M8 52 23 12h11l15 40h-10l-3-9H21l-3 9zM24 35h9l-4.5-13z'/%3E%3Ccircle cx='55' cy='48' r='4.5' fill='%23c6a664'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.demo{padding-top:56px}.demo h1{font-size:clamp(32px,4vw,46px);font-weight:500}
+.pick{display:grid;grid-template-columns:auto 1fr;gap:14px 20px;align-items:center;margin:32px 0 24px}.pick>span{font-weight:600}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tabs button,#opts button,#owner button{font:600 16px var(--b);min-height:44px;padding:0 18px;border-radius:6px;border:1px solid #4a4436;background:none;color:var(--ink);cursor:pointer}
+.tabs button:hover,#opts button:hover{border-color:var(--gold)}.tabs [aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#0b0a08}
+#owner button{background:var(--gold);border-color:var(--gold);color:#0b0a08}
+.stage{display:grid;grid-template-columns:minmax(0,1.200fr) minmax(0,1fr);gap:24px;align-items:start}
+.phone,.panel{border:1px solid #3d362a;border-radius:14px;padding:22px 24px;background:var(--panel)}
+.stage header{display:flex;justify-content:space-between;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--line)}.stage header span{color:var(--mute);font-size:15px}
+#log{display:flex;flex-direction:column;gap:10px;padding:20px 0;height:380px;overflow-y:auto}
+.m{max-width:82%;padding:10px 14px;border-radius:14px;background:#26231c;align-self:flex-start;flex:none;font-size:16px;line-height:1.45}.m.me{align-self:flex-end;background:var(--gold);color:#0b0a08}.m.sys{align-self:center;background:none;color:var(--mute);font-size:15px;text-align:center}
+#opts{display:flex;flex-wrap:wrap;gap:8px;min-height:44px}
+.panel dl div{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid var(--line);font-size:16px}.panel dt{color:var(--mute)}.panel dd{text-align:right;font-weight:600}
+#owner:not(:empty){border:1px solid var(--gold);border-radius:8px;padding:16px;margin-top:18px;font-size:16px}#owner p{margin-bottom:12px}
+.panel h2{font-size:18px;margin:22px 0 6px}#acts{color:var(--mute);font-size:15px}#acts li{padding:3px 0}
+@media(max-width:800px){.stage{grid-template-columns:minmax(0,1fr)}#log{height:300px}.pick{grid-template-columns:minmax(0,1fr);gap:8px}.pick .tabs+span{margin-top:10px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+ <a class="logo" href="index.html" aria-label="Ayan Automations, home">Ayan Automations</a>
+ <nav class="links" id="links" aria-label="Main"><a href="index.html#services">Services</a><a href="index.html#pricing">Pricing</a><a href="index.html#process">Process</a><a href="index.html#faq">FAQ</a></nav>
+ <div class="right"><a class="tel" href="tel:+19362903494">(936) 290-3494</a><a class="btn" href="index.html#contact"><span class="lg">Get a free sample</span><span class="sm">Free sample</span></a>
+ <button class="menu" type="button" aria-expanded="false" aria-controls="links" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2"/></svg></button></div>
+</div></header>
+<main><section class="demo"><div class="wrap"><h1>Product demo</h1>
+<p class="lead">Choose a trade and a situation, reply as the customer, and see what the owner sees. The businesses and prices are made up, and nothing is sent or booked.</p>
+<div class="pick"><span>Business</span><div class="tabs" role="group" aria-label="Business"><button type="button" data-t="detail">Detailer</button><button type="button" data-t="clean">Cleaner</button><button type="button" data-t="lawn">Lawn care</button><button type="button" data-t="barber">Barber</button></div>
+<span>Situation</span><div class="tabs" role="group" aria-label="Situation"><button type="button" data-s="call">Missed call</button><button type="button" data-s="quote">Quote follow-up</button><button type="button" data-s="back">Customer win-back</button></div></div>
+<div class="stage"><div class="phone"><header><strong id="biz"></strong><span>Customer’s phone</span></header><div id="log" aria-live="polite"></div><div id="opts"></div></div>
+<div class="panel"><header><strong>Owner’s view</strong><span>Sample data</span></header><dl id="card"></dl><div id="owner" aria-live="polite"></div><h2>Activity</h2><ul id="acts"></ul></div></div>
+</div></section></main>
+<footer><div class="wrap cols">
+ <div><a class="logo" href="index.html">Ayan Automations</a><p>Websites, booking and customer follow-up for service businesses in The Woodlands and Greater Houston.</p></div>
+ <div><h3>Services</h3><ul><li><a href="index.html#web">Website and Google</a></li><li><a href="index.html#calls">Calls and booking</a></li><li><a href="index.html#follow">Customer follow-up</a></li></ul></div>
+ <div><h3>Company</h3><ul><li><a href="index.html#pricing">Pricing</a></li><li><a href="index.html#process">Process</a></li><li><a href="index.html#faq">FAQ</a></li><li><a href="demo.html">Product demo</a></li></ul></div>
+ <div><h3>Contact</h3><ul><li><a href="tel:+19362903494">(936) 290-3494</a></li><li><a href="mailto:ayanautomations597@gmail.com?subject=Free%20sample%20request&amp;body=Business%20name%3A%0AWhat%20you%20need%3A%0ABest%20number%20to%20reach%20you%3A">ayanautomations597@gmail.com</a></li><li>The Woodlands, Texas</li></ul></div>
+</div><div class="wrap end">© 2026 Ayan Automations. Stock photography from Unsplash.</div></footer>
+<script>
+{const b=document.querySelector('.menu'),l=document.getElementById('links');
+const set=o=>{l.classList.toggle('open',o);b.setAttribute('aria-expanded',o)};
+b.addEventListener('click',()=>set(!l.classList.contains('open')));
+l.addEventListener('click',()=>set(false));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&l.classList.contains('open')){set(false);b.focus()}});}
+</script>
+<script src="demo.js"></script>
+</body>
+</html>
