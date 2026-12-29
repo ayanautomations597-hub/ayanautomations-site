@@ -38,24 +38,24 @@
 @media(max-width:460px){.hero .btns,.hero .btn{width:100%}}
 .halo,.words,#phone,.beats,.hero .end{display:none}.hero .btn .sm{display:none}.hero .btn .lg{display:inline}
 /* 3D stage: only when motion.js switches it on */
-.is3d .hero{display:block;overflow:visible;height:520vh}
+.is3d .hero{display:block;overflow:visible;height:360vh}
 .is3d .pin{position:sticky;top:76px;height:calc(100vh - 76px);height:calc(100svh - 76px);overflow:hidden}
 .is3d .hero .pic{position:absolute;inset:0;height:auto}
 .is3d .hero .wrap{position:absolute;inset:0;min-height:0;padding-top:0;padding-bottom:0;margin:auto;z-index:3;pointer-events:none}.is3d .hero .wrap a{pointer-events:auto}
-.is3d .halo{display:block;position:absolute;inset:0;background:radial-gradient(closest-side at 50% 50%,rgba(198,166,100,.3),rgba(198,166,100,.08) 55%,transparent);transform:scale(1.1,1);opacity:0}
+.is3d .halo{display:block;position:absolute;inset:0;background:radial-gradient(closest-side at 50% 50%,rgba(198,166,100,.16),rgba(198,166,100,.04) 55%,transparent);transform:scale(1.1,1);opacity:0}
 .is3d #phone{display:block;position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
-.is3d .words{display:block;position:absolute;inset:0;z-index:1;font-family:var(--h);font-weight:500;letter-spacing:-.03em;font-size:min(calc(13.4vw - 6vh - 6px),32vh);line-height:1}
+.is3d .words{display:block;position:absolute;inset:0;z-index:1;font-family:var(--h);font-weight:500;letter-spacing:-.03em;font-size:min(calc(10.5vw - 4.700vh - 5px),22vh);line-height:1}
 .words p{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:40vh;visibility:hidden}.words span{flex:1 1 0;white-space:nowrap}.words span:first-child{text-align:right}.words .g{color:var(--gold)}
 .is3d .beats{display:block;position:absolute;left:0;right:0;bottom:4.500vh;z-index:3;text-align:center}.beats li{position:absolute;left:24px;right:24px;bottom:0;font-size:18px;font-weight:500;visibility:hidden}.beats b{color:var(--gold);font-weight:700;margin-right:8px}
 .is3d .hero .end{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;visibility:hidden}.end h2{max-width:560px;font-size:clamp(38px,5vw,66px)}.end .lead{max-width:460px}.end .btn{margin-top:30px}
 .is3d .miss-sec{display:none}
 @media(max-width:640px){.is3d .pin{top:66px;height:calc(100vh - 66px);height:calc(100svh - 66px)}}
 @media(max-width:760px),(max-aspect-ratio:1/1){
-.is3d .hero{height:460vh}
+.is3d .hero{height:330vh}
 .is3d .hero .pic::after{background:linear-gradient(180deg,#080808 0,rgba(8,8,8,.92) 48%,rgba(8,8,8,.25) 78%,#080808 100%)}.is3d .hero .pic img{object-position:50% 100%}
 .is3d .hero .wrap{justify-content:flex-start;padding-top:clamp(22px,5vh,48px)}.is3d .hero .note{display:none}.is3d .hero h1{font-size:clamp(42px,12.500vw,60px)}.is3d .hero .what{margin-top:16px;font-size:19px}.is3d .hero .sub{font-size:17px;line-height:1.55;margin:8px 0 20px}
 .is3d .hero .btns{flex-wrap:nowrap;gap:10px}.is3d .hero .btns .btn{padding:0 18px;flex:1 1 auto;width:auto}.is3d .hero .btn .lg{display:none}.is3d .hero .btn .sm{display:inline}
-.is3d .words{font-size:min(25vw,15vh)}.words p{flex-direction:column;justify-content:space-between;align-items:stretch;gap:0;padding:4vh 0 11vh}.words span{flex:none;text-align:center!important}
+.is3d .words{font-size:min(18vw,11vh)}.words p{flex-direction:column;justify-content:space-between;align-items:stretch;gap:0;padding:4vh 0 11vh}.words span{flex:none;text-align:center!important}
 .is3d .beats{bottom:3vh}.beats li{font-size:16px;line-height:1.4}.beats b{display:block;margin:0}
 .end h2{font-size:clamp(34px,9.500vw,48px)}.is3d .hero .end .lead{font-size:17px}.end .btn{margin-top:20px}}
 </style>
@@ -74,7 +74,7 @@
 <canvas id="phone" aria-hidden="true"></canvas>
 <div class="wrap"><h1><span>Your business,</span><span>on autopilot.</span></h1>
 <p class="what">Websites and automation for Houston service businesses</p>
-<p class="sub">We build your website, set up online booking, reply to missed calls and follow up on quotes, so fewer jobs slip away while you work.</p>
+<p class="sub">We handle missed calls, online booking and quote follow-up while you work.</p>
 <div class="btns"><a class="btn" href="#contact">Get a free sample</a><a class="btn line" href="tel:+19362903494"><span class="lg">Call (936) 290-3494</span><span class="sm">Call us</span></a></div>
 <p class="note">One-time setup from $99. Serving The Woodlands and Greater Houston.</p></div>
 <ol class="beats"><li><b>2:14 PM</b> You are on a job and the phone rings out.</li><li><b>2:14 PM</b> A text goes out and they reply.</li><li><b>2:17 PM</b> Saturday at 10 AM, on your calendar.</li></ol>
@@ -82,9 +82,9 @@
 </div></section>
 
 <style>
-.marq{overflow:hidden;padding:24px 0;background:var(--gold);color:#0b0a08;position:relative;z-index:4}
-.marq div{display:flex;align-items:center;width:max-content;animation:marq 52s linear infinite}.marq:hover div{animation-play-state:paused}
-.marq span{font-weight:700;font-size:clamp(18px,1.700vw,24px);white-space:nowrap}.marq i{width:5px;height:5px;border-radius:50%;background:#0b0a08;margin:0 34px;flex:none}
+.marq{overflow:hidden;padding:22px 0;background:var(--bg);color:var(--mute);border-top:1px solid var(--line);border-bottom:1px solid var(--line);position:relative;z-index:4}
+.marq div{display:flex;align-items:center;width:max-content;animation:marq 80s linear infinite}.marq:hover div{animation-play-state:paused}
+.marq span{font-weight:500;font-size:17px;white-space:nowrap}.marq i{width:5px;height:5px;border-radius:50%;background:var(--gold);margin:0 34px;flex:none}
 @keyframes marq{to{transform:translateX(-50%)}}
 </style>
 <div class="marq" aria-label="Services"><div><span>Websites</span><i></i><span>Online booking</span><i></i><span>Missed-call text-back</span><i></i><span>Quote follow-up</span><i></i><span>Customer win-back</span><i></i><span>Website chatbots</span><i></i><span>Google profile cleanup</span><i></i><span>AI phone receptionist</span><i></i><span aria-hidden="true">Websites</span><i></i><span aria-hidden="true">Online booking</span><i></i><span aria-hidden="true">Missed-call text-back</span><i></i><span aria-hidden="true">Quote follow-up</span><i></i><span aria-hidden="true">Customer win-back</span><i></i><span aria-hidden="true">Website chatbots</span><i></i><span aria-hidden="true">Google profile cleanup</span><i></i><span aria-hidden="true">AI phone receptionist</span><i></i></div></div>
@@ -181,7 +181,7 @@ details p{color:var(--mute);padding:0 40px 22px 0;max-width:660px}
  <div><h3>Services</h3><ul><li><a href="#web">Website and Google</a></li><li><a href="#calls">Calls and booking</a></li><li><a href="#follow">Customer follow-up</a></li></ul></div>
  <div><h3>Company</h3><ul><li><a href="#pricing">Pricing</a></li><li><a href="#process">Process</a></li><li><a href="#faq">FAQ</a></li><li><a href="demo.html">Product demo</a></li></ul></div>
  <div><h3>Contact</h3><ul><li><a href="tel:+19362903494">(936) 290-3494</a></li><li><a href="mailto:ayanautomations597@gmail.com?subject=Free%20sample%20request&amp;body=Business%20name%3A%0AWhat%20you%20need%3A%0ABest%20number%20to%20reach%20you%3A">ayanautomations597@gmail.com</a></li><li>The Woodlands, Texas</li></ul></div>
-</div><div class="giant" aria-hidden="true"><span>Ayan Automations</span></div><div class="wrap end">© 2026 Ayan Automations. Stock photography from Unsplash.</div></footer>
+</div><div class="wrap end">© 2026 Ayan Automations. Stock photography from Unsplash.</div></footer>
 <script>
 {const b=document.querySelector('.menu'),l=document.getElementById('links');
 const set=o=>{l.classList.toggle('open',o);b.setAttribute('aria-expanded',o)};
