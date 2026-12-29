@@ -1,5 +1,5 @@
 // Motion only adds on top: if a library fails to load or motion is turned off, the page stays fully visible.
-(()=>{
+const start=()=>{
 if(!window.gsap||!window.ScrollTrigger||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 gsap.registerPlugin(ScrollTrigger);if(window.SplitText)gsap.registerPlugin(SplitText);
 const q=s=>gsap.utils.toArray(s);
@@ -44,4 +44,6 @@ let W,H,on=true;const size=()=>{W=c.width=hero.clientWidth;H=c.height=hero.clien
 const dots=Array.from({length:50},()=>({x:Math.random(),y:Math.random(),r:Math.random()*1.5+.4,s:Math.random()*.00035+.00012,p:Math.random()*6}));
 new IntersectionObserver(e=>on=e[0].isIntersecting).observe(hero);
 gsap.ticker.add(t=>{if(!on)return;g.clearRect(0,0,W,H);dots.forEach(d=>{d.y-=d.s;if(d.y<0)d.y=1;g.globalAlpha=.2+.4*Math.abs(Math.sin(t+d.p));g.fillStyle='#d9ba78';g.beginPath();g.arc(d.x*W+Math.sin(t*.4+d.p)*8,d.y*H,d.r,0,7);g.fill()})});
-})();
+};
+// the page's own script tags normally load these; this covers viewers that skip them
+if(window.gsap&&window.ScrollTrigger)start();else(async()=>{for(const [src,integrity] of [["https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js", "sha384-HOvlOYPIs/zjoIkWUGXkVmXsjr8GuZLV+Q+rcPwmJOVZVpvTSXQChiN4t9Euv9Vc"], ["https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js", "sha384-P8VzCVnT9NBUkMrpcIZrJbA7EBjJvh/fJS6PmP+4nLIM284DtsImIv8D0fFjIkeh"], ["https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js", "sha384-xb96EMJeax+NLXMC88ZBa1xAeAW+kn+horHh/zFlbMLG2UPWhMJJSlv7fi57hS+Q"], ["https://cdn.jsdelivr.net/npm/lenis@1.3.32/dist/lenis.min.js", "sha384-RQrdVij4tV17GVCNldm7ZbzebBRU7iihAQXwoA4F85FcNnzI8ONL7CQz4U/GWj1D"]])await new Promise(r=>{const s=Object.assign(document.createElement('script'),{src,integrity,crossOrigin:'anonymous',onload:r,onerror:r});document.head.append(s)});start()})();
