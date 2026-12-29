@@ -24,7 +24,8 @@
 <style>
 .hero{position:relative;padding:0;overflow:hidden}
 .hero .pic{position:absolute;inset:0}
-.hero .pic::after{content:"";position:absolute;inset:0;background:radial-gradient(700px 480px at 88% 0,rgba(198,166,100,.2),transparent 70%),linear-gradient(0deg,#080808 0,rgba(8,8,8,0) 26%),linear-gradient(90deg,#080808 0,rgba(8,8,8,.95) 34%,rgba(8,8,8,.5) 62%,rgba(8,8,8,.22) 100%)}
+.hero .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#080808 0,rgba(8,8,8,0) 26%),linear-gradient(90deg,rgba(8,8,8,.95) 0,rgba(8,8,8,.82) 34%,rgba(8,8,8,.25) 64%,rgba(8,8,8,.05) 100%)}
+.hero .pic img{object-position:50% 45%;filter:sepia(.4) saturate(1.2) hue-rotate(-8deg) brightness(1.08)}
 #dust{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .hero .wrap{position:relative;min-height:min(720px,calc(100svh - 76px));display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-top:72px;padding-bottom:80px}
 .hero h1{font-size:clamp(46px,6.800vw,88px);line-height:1.03;letter-spacing:-.02em}
@@ -32,8 +33,8 @@
 .hero .what{font-size:clamp(20px,2vw,24px);line-height:1.4;font-weight:600;max-width:560px;margin-top:26px;text-wrap:balance}
 .hero .sub{font-size:18px;color:#d0cbbf;max-width:500px;margin:12px 0 32px}
 .hero .note{font-size:16px;color:var(--mute);margin-top:24px}
-@media(max-width:1020px){.hero .pic::after{background:linear-gradient(90deg,#080808 0,rgba(8,8,8,.93) 48%,rgba(8,8,8,.4) 85%)}.hero .sub{max-width:430px}.hero .what{max-width:430px}.hero .pic img{object-position:80% 50%}}
-@media(max-width:760px){.hero{display:flex;flex-direction:column-reverse}.hero .pic{position:relative;height:280px;transform:none!important}.hero .pic::after{background:linear-gradient(180deg,#080808 0,rgba(8,8,8,0) 34%,rgba(8,8,8,0) 72%,#080808 100%)}.hero .wrap{min-height:0;padding-top:48px;padding-bottom:28px;width:100%}.hero .what,.hero .sub{max-width:none}}
+@media(max-width:1020px){.hero .pic::after{background:linear-gradient(0deg,#080808 0,rgba(8,8,8,0) 26%),linear-gradient(90deg,rgba(8,8,8,.94) 0,rgba(8,8,8,.8) 48%,rgba(8,8,8,.25) 90%)}.hero .sub{max-width:430px}.hero .what{max-width:430px}}
+@media(max-width:760px){.hero{display:flex;flex-direction:column-reverse}.hero .pic{position:relative;height:clamp(260px,46vw,350px);transform:none!important}.hero .pic::after{background:linear-gradient(180deg,#080808 0,rgba(8,8,8,0) 34%,rgba(8,8,8,0) 72%,#080808 100%)}.hero .wrap{min-height:0;padding-top:48px;padding-bottom:28px;width:100%}.hero .what,.hero .sub{max-width:none}}
 @media(max-width:460px){.hero .btns,.hero .btn{width:100%}}
 </style>
 </head>
@@ -45,7 +46,7 @@
  <button class="menu" type="button" aria-expanded="false" aria-controls="links" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2"/></svg></button></div>
 </div></header>
 <main>
-<section class="hero"><div class="pic"><img src="https://images.unsplash.com/photo-1646640381839-02748ae8ddf0?auto=format&amp;fit=crop&amp;q=75&amp;w=1800" srcset="https://images.unsplash.com/photo-1646640381839-02748ae8ddf0?auto=format&amp;fit=crop&amp;q=75&amp;w=900 900w, https://images.unsplash.com/photo-1646640381839-02748ae8ddf0?auto=format&amp;fit=crop&amp;q=75&amp;w=1400 1400w, https://images.unsplash.com/photo-1646640381839-02748ae8ddf0?auto=format&amp;fit=crop&amp;q=75&amp;w=2000 2000w" sizes="100vw" width="1800" height="1200" fetchpriority="high" alt="Contractor in a work vest using a drill on the side of a building" onerror="this.parentNode.remove()"></div>
+<section class="hero"><div class="pic"><img src="https://images.unsplash.com/photo-1510623425998-4894a2ad0da9?auto=format&amp;fit=crop&amp;q=75&amp;w=1800" srcset="https://images.unsplash.com/photo-1510623425998-4894a2ad0da9?auto=format&amp;fit=crop&amp;q=75&amp;w=900 900w, https://images.unsplash.com/photo-1510623425998-4894a2ad0da9?auto=format&amp;fit=crop&amp;q=75&amp;w=1400 1400w, https://images.unsplash.com/photo-1510623425998-4894a2ad0da9?auto=format&amp;fit=crop&amp;q=75&amp;w=2000 2000w" sizes="100vw" width="1800" height="1200" fetchpriority="high" alt="Houston skyline at night with highway light trails" onerror="this.parentNode.remove()"></div>
 <div class="wrap"><h1><span>Your business,</span><span>on autopilot.</span></h1>
 <p class="what">Websites and automation for Houston service businesses</p>
 <p class="sub">We build your website, set up online booking, reply to missed calls and follow up on quotes, so fewer jobs slip away while you work.</p>
@@ -64,13 +65,13 @@
 .trades{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:44px}
 .trades li{position:relative;aspect-ratio:19/14;border-radius:10px;overflow:hidden;background:#1a1814}
 .trades li::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,8,8,.88) 0,rgba(8,8,8,.1) 48%)}
-.trades img{transition:transform .8s cubic-bezier(.2,.7,.2,1);filter:saturate(.85)}.trades li:hover img{transform:scale(1.06)}
+.trades img{transition:transform .8s cubic-bezier(.2,.7,.2,1);filter:saturate(.8) brightness(.9) contrast(1.05)}.trades li:hover img{transform:scale(1.06)}
 .trades h3{position:absolute;z-index:1;left:22px;bottom:18px;right:16px;font-size:21px}
 @media(max-width:760px){.trades{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.trades h3{font-size:16px;left:14px;bottom:12px;right:10px}}
 </style>
 <section><div class="wrap"><h2>Built for businesses that work by appointment and by quote</h2>
 <p class="lead">Each setup uses your own services, prices and wording, whatever trade you are in.</p>
-<ul class="trades"><li><img src="https://images.unsplash.com/photo-1780558852670-3f49298ecc1f?auto=format&amp;fit=crop&amp;w=760&amp;h=560&amp;q=70" width="760" height="560" loading="lazy" alt="Detailer polishing a car hood" onerror="this.remove()"><h3>Auto detailing</h3></li><li><img src="https://images.unsplash.com/photo-1758273238415-01ec03d9ef27?auto=format&amp;fit=crop&amp;w=760&amp;h=560&amp;q=70" width="760" height="560" loading="lazy" alt="Cleaner mopping a bright living room" onerror="this.remove()"><h3>House cleaning</h3></li><li><img src="https://images.unsplash.com/photo-1779636489740-6077a4198be6?auto=format&amp;fit=crop&amp;w=760&amp;h=560&amp;q=70" width="760" height="560" loading="lazy" alt="Two workers mowing and trimming a lawn beside a brick house" onerror="this.remove()"><h3>Lawn care</h3></li><li><img src="https://images.unsplash.com/photo-1593702295094-aea22597af65?auto=format&amp;fit=crop&amp;w=760&amp;h=560&amp;q=70" width="760" height="560" loading="lazy" alt="Barber cutting a client’s hair" onerror="this.remove()"><h3>Barbershops</h3></li><li><img src="https://images.unsplash.com/photo-1771340012319-0b4fca008b54?auto=format&amp;fit=crop&amp;w=760&amp;h=560&amp;q=70" width="760" height="560" loading="lazy" alt="Mechanic working under the hood of a car in a shop" onerror="this.remove()"><h3>Auto repair</h3></li><li><img src="https://images.unsplash.com/photo-1620653713380-7a34b773fef8?auto=format&amp;fit=crop&amp;w=760&amp;h=560&amp;q=70" width="760" height="560" loading="lazy" alt="Hand tightening a pipe on a water heater" onerror="this.remove()"><h3>Plumbing and handyman</h3></li></ul></div></section>
+<ul class="trades"><li><img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&amp;fit=crop&amp;w=760&amp;h=560&amp;q=70" width="760" height="560" loading="lazy" alt="Detailer hand washing a black car outside a brick building" onerror="this.remove()"><h3>Auto detailing</h3></li><li><img src="https://images.unsplash.com/photo-1603712725038-e9334ae8f39f?auto=format&amp;fit=crop&amp;w=760&amp;h=560&amp;q=70" width="760" height="560" loading="lazy" alt="Silhouette of a cleaner mopping a lobby at sunset" onerror="this.remove()"><h3>Cleaning</h3></li><li><img src="https://images.unsplash.com/photo-1605117882932-f9e32b03fea9?auto=format&amp;fit=crop&amp;w=760&amp;h=560&amp;q=70" width="760" height="560" loading="lazy" alt="Worker trimming the edge of a front lawn" onerror="this.remove()"><h3>Lawn care</h3></li><li><img src="https://images.unsplash.com/photo-1567894340315-735d7c361db0?auto=format&amp;fit=crop&amp;w=760&amp;h=560&amp;q=70" width="760" height="560" loading="lazy" alt="Barber cutting a customer’s hair" onerror="this.remove()"><h3>Barbershops</h3></li><li><img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&amp;fit=crop&amp;w=760&amp;h=560&amp;q=70" width="760" height="560" loading="lazy" alt="Greasy hands tightening an engine part with a wrench" onerror="this.remove()"><h3>Auto repair</h3></li><li><img src="https://images.unsplash.com/photo-1625148230889-8195e85aae6b?auto=format&amp;fit=crop&amp;w=760&amp;h=560&amp;q=70" width="760" height="560" loading="lazy" alt="Handyman wearing a full tool belt beside a ladder" onerror="this.remove()"><h3>Handyman and plumbing</h3></li></ul></div></section>
 
 <style>
 .miss{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.050fr);gap:48px 80px;align-items:center}.miss .btn{margin-top:30px}
